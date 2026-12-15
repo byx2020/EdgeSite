@@ -3,7 +3,7 @@ title: 一个只需两步就能屏蔽QQ字体或气泡的简单方法
 date: 2025-02-15 13:09:00
 description: 拒绝QQ各种乱七八糟的消息字体或气泡
 tags:
-- QQ
+- qq
 - 优化
 heroImage: { src: 'image/txl_450x150.webp', color: '#0376f8ff' }
 language: '中文'

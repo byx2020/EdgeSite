@@ -63,6 +63,13 @@ const headings = [
 
 <template>
   <main class="pure-view">
+    <div class="pure-back-row">
+      <RouterLink class="pure-back-btn" to="/">
+        <span class="i-ri-arrow-left-line" aria-hidden="true" />
+        返回
+      </RouterLink>
+    </div>
+
     <div class="doc-layout">
       <article class="doc-content markdown-body">
         <h1 class="pure-page-title">
@@ -226,13 +233,18 @@ const headings = [
 }
 
 .doc-toc-list a {
+  display: block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.5rem;
   color: hsl(var(--pure-muted-foreground));
   font-size: 0.875rem;
   text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .doc-toc-list a:hover {
   color: hsl(var(--pure-primary));
+  background-color: hsl(var(--pure-primary) / 0.1);
 }
 
 .hobby-list :deep(li),
@@ -250,9 +262,28 @@ const headings = [
 }
 
 .doc-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   color: hsl(var(--pure-foreground));
   font-weight: 500;
+  list-style: none;
   cursor: pointer;
+}
+
+.doc-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.doc-details summary::after {
+  margin-inline-start: auto;
+  color: hsl(var(--pure-muted-foreground));
+  content: "→";
+  transition: transform 0.2s ease;
+}
+
+.doc-details[open] summary::after {
+  transform: rotate(90deg);
 }
 
 .doc-details p {
@@ -267,6 +298,8 @@ const headings = [
 .doc-details-img img {
   max-width: 100%;
   height: auto;
+  margin: 0.5rem 0 0;
+  box-shadow: none;
   border-radius: 0.5rem;
 }
 
@@ -312,9 +345,11 @@ const headings = [
   display: block;
   width: 2.5rem;
   height: 2.5rem;
+  margin: 0;
   padding: 0.5rem;
   border-radius: 0.5rem;
   background-color: hsl(var(--pure-card));
+  box-shadow: none;
   object-fit: contain;
 }
 
@@ -385,7 +420,7 @@ const headings = [
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   .doc-layout {
     grid-template-columns: minmax(0, 1fr) 15rem;
     gap: 2.5rem;

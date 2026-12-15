@@ -3,7 +3,7 @@ title: Markdown 语法支持
 date: 2020-01-01 00:00:00
 description: 'Markdown 是一种轻量级的「标记语言」。'
 tags:
-  - Markdown
+  - markdown
 heroImage: { src: 'image/thumbnail.webp', color: '#B4C6DA' }
 language: '中文'
 hide: 'index'

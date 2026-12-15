@@ -53,6 +53,13 @@ const headings = [
 
 <template>
   <main class="pure-view">
+    <div class="pure-back-row">
+      <RouterLink class="pure-back-btn" to="/">
+        <span class="i-ri-arrow-left-line" aria-hidden="true" />
+        返回
+      </RouterLink>
+    </div>
+
     <div class="doc-layout">
       <article class="doc-content markdown-body">
         <h1 class="pure-page-title">
@@ -209,13 +216,18 @@ const headings = [
 }
 
 .doc-toc-list a {
+  display: block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.5rem;
   color: hsl(var(--pure-muted-foreground));
   font-size: 0.875rem;
   text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .doc-toc-list a:hover {
   color: hsl(var(--pure-primary));
+  background-color: hsl(var(--pure-primary) / 0.1);
 }
 
 .friend-grid {
@@ -228,6 +240,7 @@ const headings = [
 .friend-card {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   gap: 0.75rem;
   height: 100%;
   padding: 0.625rem 1rem;
@@ -236,6 +249,7 @@ const headings = [
   border-radius: 1rem;
   background-color: hsl(var(--pure-background));
   color: hsl(var(--pure-foreground));
+  text-align: start;
   text-decoration: none;
   transition: background-color 0.2s ease;
 }
@@ -245,10 +259,13 @@ const headings = [
 }
 
 .friend-avatar {
+  flex: none;
   width: 3.5rem;
   height: 3.5rem;
   min-width: 3.5rem;
+  margin: 0;
   border-radius: 9999px;
+  box-shadow: none;
   object-fit: cover;
   background-color: hsl(var(--pure-card));
 }
@@ -258,6 +275,7 @@ const headings = [
   flex-direction: column;
   gap: 0.25rem;
   min-width: 0;
+  text-align: start;
 }
 
 .friend-name {
@@ -285,9 +303,28 @@ const headings = [
 }
 
 .doc-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   color: hsl(var(--pure-foreground));
   font-weight: 500;
+  list-style: none;
   cursor: pointer;
+}
+
+.doc-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.doc-details summary::after {
+  margin-inline-start: auto;
+  color: hsl(var(--pure-muted-foreground));
+  content: "→";
+  transition: transform 0.2s ease;
+}
+
+.doc-details[open] summary::after {
+  transform: rotate(90deg);
 }
 
 .apply-tip {
@@ -390,7 +427,7 @@ const headings = [
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   .doc-layout {
     grid-template-columns: minmax(0, 1fr) 15rem;
     gap: 2.5rem;

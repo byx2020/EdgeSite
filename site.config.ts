@@ -80,8 +80,8 @@ export default defineSiteConfig({
     lazy: true,
   },
   pageSize: 10,
-  // 旧站列表/归档按 updatedDate ?? publishDate 倒序
-  orderBy: 'updated',
+  // 旧站文章列表按 publishDate 倒序，展示时优先用 updatedDate（归档按 updatedDate 优先分组并在页面内按年份倒序）
+  orderBy: 'date',
   statistics: {
     enable: true,
     readTime: {

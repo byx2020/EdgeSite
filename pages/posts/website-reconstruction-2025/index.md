@@ -5,8 +5,8 @@ description: 文档站 + 博客混合需求，框架选型 / 样式修改 / IP�
 tags:
 - 个人网站
 - 域名备案
-- Astro
-- Valaxy
+- astro
+- valaxy
 language: '中文'
 ---
 
