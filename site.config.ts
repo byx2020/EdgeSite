@@ -1,0 +1,104 @@
+import { defineSiteConfig } from 'valaxy'
+
+export default defineSiteConfig({
+  lang: 'zh-CN',
+  languages: ['zh-CN'],
+  title: '边缘星云',
+  url: 'https://valaxy.byx2020.com/',
+  description: '边缘星2020的个人网站，包含EdgeCloud文档、边缘星的杂货铺、红色警戒2地图及其他博客文章等内容',
+  timezone: 'Asia/Shanghai',
+  author: {
+    name: '边缘星2020',
+    email: 'byx2020@outlook.es',
+    link: 'https://github.com/byx2020',
+    avatar: '/images/avatar.webp',
+    status: {
+      emoji: '🌌',
+      message: '众星罗列夜明深，岩点孤灯月未沉',
+    },
+  },
+  favicon: '/favicon/favicon.ico',
+  feed: {
+    favicon: '/favicon/favicon.ico',
+  },
+  social: [
+    {
+      name: '邮箱',
+      link: 'mailto:byx2020@outlook.es',
+      icon: 'i-ri-mail-line',
+      color: '#0078D4',
+    },
+    {
+      name: '百度贴吧',
+      link: 'https://tieba.baidu.com/home/main?id=tb.1.a19822cf.Zehl_-_tqj0LI8cqoJoGuw',
+      icon: 'i-ri-baidu-fill',
+      color: '#306EFF',
+    },
+    {
+      name: '小红书',
+      link: 'https://www.xiaohongshu.com/user/profile/65e42e85000000000500d20f',
+      icon: 'i-simple-icons-xiaohongshu',
+      color: '#FF2442',
+    },
+    {
+      name: '哔哩哔哩',
+      link: 'https://space.bilibili.com/143571804',
+      icon: 'i-ri-bilibili-line',
+      color: '#FB7299',
+    },
+    {
+      name: '网易云音乐',
+      link: 'https://music.163.com/#/playlist?id=619361927',
+      icon: 'i-ri-netease-cloud-music-line',
+      color: '#C20C0C',
+    },
+    {
+      name: 'Steam',
+      link: 'https://steamcommunity.com/id/byx2020/',
+      icon: 'i-ri-steam-line',
+      color: '#1B2838',
+    },
+    {
+      name: 'GitHub',
+      link: 'https://github.com/byx2020',
+      icon: 'i-ri-github-line',
+      color: '#181717',
+    },
+    {
+      name: '边缘星墟',
+      link: 'https://jq.qq.com/?_wv=1027&k=9StgNYMV',
+      icon: 'i-ri-qq-line',
+      color: '#12B7F5',
+    },
+  ],
+  search: {
+    enable: true,
+    provider: 'local',
+  },
+  comment: {
+    enable: true,
+    lazy: true,
+  },
+  pageSize: 10,
+  // 旧站列表/归档按 updatedDate ?? publishDate 倒序
+  orderBy: 'updated',
+  statistics: {
+    enable: true,
+    readTime: {
+      speed: {
+        cn: 300,
+        en: 100,
+      },
+    },
+  },
+  mediumZoom: {
+    enable: true,
+    selector: '.markdown-body img:not(.no-zoom)',
+    options: {
+      background: 'hsl(var(--pure-background) / 0.9)',
+    },
+  },
+  llms: {
+    enable: true,
+  },
+})
