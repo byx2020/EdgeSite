@@ -73,7 +73,17 @@ export default defineSiteConfig({
   ],
   search: {
     enable: true,
-    provider: 'local',
+    provider: 'fuse',
+  },
+  fuse: {
+    // 默认 pages/**/*.md 会把条款页也收进来，仅索引文章
+    pattern: 'pages/posts/**/*.md',
+    options: {
+      // 生成器以 includes('content') 判断是否写入正文，必须保留纯字符串 'content'
+      keys: ['title', 'tags', 'excerpt', 'content'],
+      threshold: 0.35,
+      ignoreLocation: true,
+    },
   },
   comment: {
     enable: true,
