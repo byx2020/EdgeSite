@@ -1,5 +1,8 @@
 <script lang="ts" setup>
 import { useSiteConfig } from 'valaxy'
+import { usePageTitle } from 'valaxy-theme-pure/client'
+
+usePageTitle('关于')
 
 const siteConfig = useSiteConfig()
 

@@ -1,6 +1,9 @@
 <script lang="ts" setup>
 import { useSiteConfig } from 'valaxy'
+import { usePageTitle } from 'valaxy-theme-pure/client'
 import { ref } from 'vue'
+
+usePageTitle('友链')
 
 const siteConfig = useSiteConfig()
 

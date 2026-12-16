@@ -5,6 +5,11 @@ import { addonWaline } from 'valaxy-addon-waline'
 export default defineValaxyConfig<ThemeConfig>({
   theme: 'pure',
 
+  features: {
+    // 关闭自动提取正文首图作为分享图，文章分享图由显式字段 / heroImage / 站点默认图决定
+    extractFirstImage: false,
+  },
+
   themeConfig: {
     colors: {
       primary: '#9200D1',

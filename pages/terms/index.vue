@@ -1,4 +1,8 @@
 <script lang="ts" setup>
+import { usePageTitle } from 'valaxy-theme-pure/client'
+
+usePageTitle('Site Policy')
+
 const terms = [
   { title: '隐私政策', link: '/terms/privacy-policy' },
   { title: '服务条款', link: '/terms/terms-and-conditions' },
