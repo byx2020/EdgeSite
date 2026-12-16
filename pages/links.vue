@@ -168,6 +168,16 @@ const headings = [
       </aside>
     </div>
 
+    <PureTOCDrawer :enabled="headings.length > 0">
+      <template #default="{ close }">
+        <ul class="doc-toc-list">
+          <li v-for="item in headings" :key="item.id">
+            <a :href="`#${item.id}`" @click="close">{{ item.text }}</a>
+          </li>
+        </ul>
+      </template>
+    </PureTOCDrawer>
+
     <Transition name="pure-toast">
       <div v-if="toast" class="pure-toast" role="status" aria-live="polite">
         {{ toast }}

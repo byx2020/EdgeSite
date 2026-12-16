@@ -190,6 +190,16 @@ const headings = [
         </div>
       </aside>
     </div>
+
+    <PureTOCDrawer :enabled="headings.length > 0">
+      <template #default="{ close }">
+        <ul class="doc-toc-list">
+          <li v-for="item in headings" :key="item.id">
+            <a :href="`#${item.id}`" @click="close">{{ item.text }}</a>
+          </li>
+        </ul>
+      </template>
+    </PureTOCDrawer>
   </main>
 </template>
 

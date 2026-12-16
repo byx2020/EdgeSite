@@ -93,16 +93,13 @@ export default defineSiteConfig({
     lazy: true,
   },
   pageSize: 10,
+  // 长代码块折叠阈值（px，约等于 15 行）→ 触发 Valaxy useCollapseCode 与主题旧站样式
+  codeHeightLimit: 384,
   // 旧站文章列表按 publishDate 倒序，展示时优先用 updatedDate（归档按 updatedDate 优先分组并在页面内按年份倒序）
   orderBy: 'date',
+  // 阅读时长由主题 statistics 钩子按旧站 Astro Pure 算法计算（CJK 按字、200 词/分）
   statistics: {
     enable: true,
-    readTime: {
-      speed: {
-        cn: 300,
-        en: 100,
-      },
-    },
   },
   mediumZoom: {
     enable: true,

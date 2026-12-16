@@ -10,6 +10,13 @@ export default defineValaxyConfig<ThemeConfig>({
     extractFirstImage: false,
   },
 
+  markdown: {
+    // 正文外链追加主题样式箭头（对齐旧站 content.externalLinks）
+    externalLinks: {
+      class: 'pure-external-link',
+    },
+  },
+
   themeConfig: {
     colors: {
       primary: '#9200D1',
