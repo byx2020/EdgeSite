@@ -6,7 +6,7 @@ description: 在如今这种“随处可见劝人不要全网同名同头像评�
 tags:
 - 全网同名
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 随着时代发展，大众隐私意识愈发强烈，在意网络隐私的人越来越多，  

@@ -5,7 +5,7 @@ description: 从样式自由到内容安全，三个优势无可替代
 tags:
 - 个人网站
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 首先得承认的是，相对于十年前或者更早的时间，如今个人网站的作用确实已经小了很多。

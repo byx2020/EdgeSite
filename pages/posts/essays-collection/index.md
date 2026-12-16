@@ -5,7 +5,7 @@ description: 记录一些零散的想法和随笔。
 tags:
 - 漫谈
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 ::: details 点击展开

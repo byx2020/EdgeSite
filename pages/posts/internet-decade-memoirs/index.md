@@ -5,7 +5,7 @@ description: 这只是一篇草稿，完成度不足十分之一，后续会慢�
 tags:
 - 杂项
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 ::: danger DANGER

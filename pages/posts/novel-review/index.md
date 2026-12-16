@@ -7,7 +7,7 @@ tags:
 - 小说
 - 起点
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 ::: info 漩涡书院(NGA)

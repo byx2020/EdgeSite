@@ -6,7 +6,7 @@ tags:
   - markdown
 heroImage: { src: 'image/thumbnail.webp', color: '#B4C6DA' }
 language: '中文'
-hide: 'index'
+hideOnPageTypes: home
 ---
 
 ## 基本语法
