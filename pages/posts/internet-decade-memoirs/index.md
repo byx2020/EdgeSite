@@ -4,6 +4,7 @@ date: 1999-01-01 20:20:00
 description: 这只是一篇草稿，完成度不足十分之一，后续会慢慢补充修改
 tags:
 - 杂项
+heroImage: { src: 'image/internet-decade-memoirs_600x200.webp', color: '#D9A441' }
 language: '中文'
 hideOnPageTypes: home
 ---

@@ -5,6 +5,7 @@ description: 以本站为例，测试各大搜索引擎对于个人网站的收�
 tags:
 - 个人网站
 - 搜索引擎
+heroImage: { src: 'image/website-inclusion-2025_600x200.webp', color: '#18A4C9' }
 language: '中文'
 ---
 

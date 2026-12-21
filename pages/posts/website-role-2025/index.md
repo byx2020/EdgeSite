@@ -4,6 +4,7 @@ date: 2025-11-08 20:20:00
 description: 从样式自由到内容安全，三个优势无可替代
 tags:
 - 个人网站
+heroImage: { src: 'image/website-role-2025_600x200.webp', color: '#8A63F0' }
 language: '中文'
 hideOnPageTypes: home
 ---

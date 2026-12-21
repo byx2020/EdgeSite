@@ -5,6 +5,7 @@ description: 安卓开源相册应用Aves推荐，更专注于导航和搜索，
 tags:
 - 标签相册
 - 图片检索
+heroImage: { src: 'image/app-recommendation-aves_600x200.webp', color: '#0EA8B5' }
 language: '中文'
 ---
 

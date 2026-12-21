@@ -7,6 +7,7 @@ tags:
 - 域名备案
 - astro
 - valaxy
+heroImage: { src: 'image/website-reconstruction-2025_600x200.webp', color: '#5B6BE8' }
 language: '中文'
 ---
 

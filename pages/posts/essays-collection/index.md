@@ -4,6 +4,7 @@ date: 1999-03-20 20:20:00
 description: 记录一些零散的想法和随笔。
 tags:
 - 漫谈
+heroImage: { src: 'image/essays-collection_600x200.webp', color: '#D98B6B' }
 language: '中文'
 hideOnPageTypes: home
 ---

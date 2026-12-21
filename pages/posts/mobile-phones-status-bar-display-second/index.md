@@ -5,6 +5,7 @@ description: 目前大部分手机在左上角状态栏显示的时间，基本�
 tags:
 - 手机状态栏
 - 时间显秒
+heroImage: { src: 'image/mobile-phones-status-bar-display-second_600x200.webp', color: '#2E8FE8' }
 language: '中文'
 ---
 
