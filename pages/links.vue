@@ -25,8 +25,8 @@ const logbook = [
 const applyTip = [
   { name: '名称', val: '边缘星云' },
   { name: '简介', val: '边缘星2020的个人网站，包含EdgeCloud文档、边缘星的杂货铺、红色警戒2地图及其他博客文章等内容' },
-  { name: '链接', val: 'https://byx2020.com/' },
-  { name: '头像', val: 'https://byx2020.com/favicon/favicon.ico' },
+  { name: '链接', val: 'https://www.byx2020.com/' },
+  { name: '头像', val: 'https://www.byx2020.com/favicon/favicon.ico' },
 ]
 
 const toast = ref('')
