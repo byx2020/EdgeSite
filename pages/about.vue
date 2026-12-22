@@ -167,7 +167,7 @@ const headings = [
         <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
         <ul>
           <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a></li>
-          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://github.com/byx2020/valaxy-theme-pure" target="_blank" rel="noopener">Pure</a></li>
+          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://github.com/byx2020/Valaxy-Theme-Pure" target="_blank" rel="noopener">Pure</a></li>
           <li>网站托管：<a href="https://pages.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Pages</a></li>
           <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a></li>
         </ul>

@@ -140,7 +140,7 @@ const headings = [
           </template>
         </blockquote>
         <p>
-          可通过下方留言或 <a href="https://github.com/byx2020/astro-theme-pure/blob/main/public/links.json" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
+          可通过下方留言或 <a href="https://github.com/byx2020/Astro-Theme-Pure/blob/main/public/links.json" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
         </p>
         <ul>
           <li>在你的网站上推荐了本站链接</li>

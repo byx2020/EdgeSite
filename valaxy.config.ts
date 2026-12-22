@@ -6,6 +6,8 @@ export default defineValaxyConfig<ThemeConfig>({
   theme: 'pure',
 
   features: {
+    // 单语站点，正文不包含 ::: zh-CN / ::: en 容器，关闭 CSS 单页国际化以减小运行时与样式开销
+    cssI18n: false,
     // 关闭自动提取正文首图作为分享图，文章分享图由显式字段 / heroImage / 站点默认图决定
     extractFirstImage: false,
   },
