@@ -24,7 +24,7 @@ const logbook = [
 ]
 const applyTip = [
   { name: '名称', val: '边缘星云' },
-  { name: '简介', val: '边缘星2020的个人网站，包含EdgeCloud文档、边缘星的杂货铺、红色警戒2地图及其他博客文章等内容' },
+  { name: '简介', val: '边缘星2020的个人网站，记录个人文章、作品整理与项目分享等内容' },
   { name: '链接', val: 'https://www.byx2020.com/' },
   { name: '头像', val: 'https://www.byx2020.com/favicon/favicon.ico' },
 ]
@@ -140,7 +140,7 @@ const headings = [
           </template>
         </blockquote>
         <p>
-          可通过下方留言或 <a href="https://github.com/byx2020/Astro-Theme-Pure/blob/main/public/links.json" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
+          可通过下方留言或 <a href="https://github.com/byx2020/EdgeSite/blob/valaxy/pages/links.vue" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
         </p>
         <ul>
           <li>在你的网站上推荐了本站链接</li>

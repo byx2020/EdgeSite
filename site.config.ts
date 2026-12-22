@@ -5,7 +5,7 @@ export default defineSiteConfig({
   languages: ['zh-CN'],
   title: '边缘星云',
   url: 'https://www.byx2020.com/',
-  description: '边缘星2020的个人网站，包含EdgeCloud文档、边缘星的杂货铺、红色警戒2地图及其他博客文章等内容',
+  description: '边缘星2020的个人网站，记录个人文章、作品整理与项目分享等内容',
   seo: {
     ogImage: '/images/social-card.png',
   },

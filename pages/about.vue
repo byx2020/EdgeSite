@@ -54,6 +54,7 @@ const timeline = [
   { date: '2020-05-02', html: '网站诞生，基于 <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> 框架的 <a href="https://github.com/YunYouJun/hexo-theme-yun" target="_blank" rel="noopener">Yun</a> 主题构建' },
   { date: '2020-11-12', html: '更换网站域名为 <a href="https://www.byx2020.com" target="_blank" rel="noopener">byx2020.com</a>' },
   { date: '2025-10-02', html: '网站改版，基于 <a href="https://astro.build/" target="_blank" rel="noopener">Astro</a> 框架的 <a href="https://github.com/cworld1/astro-theme-pure" target="_blank" rel="noopener">Pure</a> 主题完全重构' },
+  { date: '2026-12-22', html: '网站再次改版，迁移至 <a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> 框架的 <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Valaxy Theme Pure</a> 主题，原 Astro 站点保留至 <a href="https://astro.byx2020.com/" target="_blank" rel="noopener">astro.byx2020.com</a>' },
 ]
 
 const headings = [
@@ -166,9 +167,9 @@ const headings = [
         </ul>
         <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
         <ul>
-          <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a></li>
-          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://github.com/byx2020/Valaxy-Theme-Pure" target="_blank" rel="noopener">Pure</a></li>
-          <li>网站托管：<a href="https://pages.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Pages</a></li>
+          <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">Cloudflare</a></li>
+          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Valaxy Theme Pure</a></li>
+          <li>网站托管：<a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Workers</a></li>
           <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a></li>
         </ul>
 
