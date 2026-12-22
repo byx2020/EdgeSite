@@ -15,8 +15,8 @@ importers:
         specifier: ^0.2.3
         version: 0.2.3(typescript@5.9.3)(valaxy@1.7.1(@devframes/agentic@1.5.0(crossws@0.4.17(srvx@1.0.10))(devframe@1.5.0))(@oxc-project/types@0.161.0)(@vue/devtools-api@8.2.1)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.10))(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(srvx@1.0.10)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))(yaml@2.9.1))
       valaxy-theme-pure:
-        specifier: ^0.1.6
-        version: 0.1.6(@oxc-project/types@0.161.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(typescript@5.9.3)(valaxy@1.7.1(@devframes/agentic@1.5.0(crossws@0.4.17(srvx@1.0.10))(devframe@1.5.0))(@oxc-project/types@0.161.0)(@vue/devtools-api@8.2.1)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.10))(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(srvx@1.0.10)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))(yaml@2.9.1))(vite@8.4.3)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        specifier: ^0.1.7
+        version: 0.1.7(@oxc-project/types@0.161.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(typescript@5.9.3)(valaxy@1.7.1(@devframes/agentic@1.5.0(crossws@0.4.17(srvx@1.0.10))(devframe@1.5.0))(@oxc-project/types@0.161.0)(@vue/devtools-api@8.2.1)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.10))(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(srvx@1.0.10)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))(yaml@2.9.1))(vite@8.4.3)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
       vue:
         specifier: ^3.5.46
         version: 3.5.47(typescript@5.9.3)
@@ -1174,9 +1174,6 @@ packages:
 
   '@valaxyjs/devtools@1.7.1':
     resolution: {integrity: sha512-DI2BW5V0NdTkR8fyieni8J3200clh3h7GESS+ZiFhnQlQWL1oYBSg7uCAKJyjfu3C54YtSkeg+Dw30S1A0EgOQ==}
-
-  '@valaxyjs/utils@1.7.0':
-    resolution: {integrity: sha512-KVQgRReLtiIAGRnX4Os7admT6JTBWWwJWXV+/MrFVALswpJkW03sNUjrn9E0HJZ9I1AXkvE2dpWaPC7mRBDlEQ==}
 
   '@valaxyjs/utils@1.7.1':
     resolution: {integrity: sha512-Kg6Q2BFb3zILQ/ZeAG10+m51h6gKxot4qvo1D/fo8EuKaEuWEZWFTxUS648RMpGqe007j/7tZYOJCttW9y1VaA==}
@@ -2645,8 +2642,8 @@ packages:
     peerDependencies:
       valaxy: '>=0.22'
 
-  valaxy-theme-pure@0.1.6:
-    resolution: {integrity: sha512-Iw8T1cQZd4rbfuV4AW7rNKTl0QcL76vPDdLZA7kgcSAJmPVtpAKtZYWBdF4S/qjNB1p2hHdOpnFOvCw8v92ohw==}
+  valaxy-theme-pure@0.1.7:
+    resolution: {integrity: sha512-kieKXX0ts5KKVFCMBn8ALk7mRDu4UMn0SIMhnqS5bNW7aUyzeN0vlmA9H2k7AN3grApsrWWX0zXe52cVLggqXg==}
     peerDependencies:
       valaxy: '>=1.0.0-rc.11 <2'
       vue: ^3.5.41
@@ -3983,8 +3980,6 @@ snapshots:
       - srvx
       - typescript
       - vite
-
-  '@valaxyjs/utils@1.7.0': {}
 
   '@valaxyjs/utils@1.7.1': {}
 
@@ -5428,13 +5423,13 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  valaxy-theme-pure@0.1.6(@oxc-project/types@0.161.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(typescript@5.9.3)(valaxy@1.7.1(@devframes/agentic@1.5.0(crossws@0.4.17(srvx@1.0.10))(devframe@1.5.0))(@oxc-project/types@0.161.0)(@vue/devtools-api@8.2.1)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.10))(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(srvx@1.0.10)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))(yaml@2.9.1))(vite@8.4.3)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)):
+  valaxy-theme-pure@0.1.7(@oxc-project/types@0.161.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(typescript@5.9.3)(valaxy@1.7.1(@devframes/agentic@1.5.0(crossws@0.4.17(srvx@1.0.10))(devframe@1.5.0))(@oxc-project/types@0.161.0)(@vue/devtools-api@8.2.1)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.10))(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(srvx@1.0.10)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))(yaml@2.9.1))(vite@8.4.3)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)):
     dependencies:
       '@iconify-json/ant-design': 1.2.9
       '@iconify-json/ri': 1.2.10
       '@iconify-json/simple-icons': 1.2.107
       '@unhead/vue': 3.5.5(@oxc-project/types@0.161.0)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.153.0)(rolldown@1.4.0)(vite@8.4.3)(vue@3.5.47(typescript@5.9.3))
-      '@valaxyjs/utils': 1.7.0
+      '@valaxyjs/utils': 1.7.1
       '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
       '@waline/client': 3.18.0(typescript@5.9.3)
       qrcode: 1.5.4
