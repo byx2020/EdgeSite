@@ -1,0 +1,42 @@
+# EdgeSite（https://www.byx2020.com）旧 URL → 最终地址 301 映射
+# 文件位置：public/_redirects（Valaxy/Vite 构建时原样复制到 dist/_redirects，由 wrangler.jsonc 的 Workers Static Assets 解析，本身不会对外暴露）
+# 规则说明：每条显式写 301（缺省为 302）；只精确匹配 path，不匹配协议/主机；静态规则在前、动态规则在后
+# 目标均为最终地址：docs 站使用 canonical 形式（栏目根带斜杠、内页不带斜杠），不指向会触发 auto-trailing-slash 307 的 .html 地址
+# 查询参数：目标不带 ?，Workers 会自动把原查询串附加到 Location；请勿在目标里写 ?xxx，否则原查询串会被目标查询串替换
+
+# --- EdgeCloud 文档（旧 /docs-ec/* → docs /ec/*） ---
+/docs-ec https://docs.byx2020.com/ec/ 301
+/docs-ec/ https://docs.byx2020.com/ec/ 301
+/docs-ec/intro/ec https://docs.byx2020.com/ec/intro/ec 301
+/docs-ec/intro/ec/ https://docs.byx2020.com/ec/intro/ec 301
+/docs-ec/intro/help https://docs.byx2020.com/ec/intro/help 301
+/docs-ec/intro/help/ https://docs.byx2020.com/ec/intro/help 301
+
+# --- QQ 文档（旧 /docs-qq/* → docs /qq/*） ---
+/docs-qq/log/ban https://docs.byx2020.com/qq/log/ban 301
+/docs-qq/log/ban/ https://docs.byx2020.com/qq/log/ban 301
+/docs-qq/rss.xml https://docs.byx2020.com/qq/ 301
+
+# --- 旧文档索引与主题文档（/docs/* → docs /、/pure/guide/*、/pure/） ---
+/docs https://docs.byx2020.com/ 301
+/docs/ https://docs.byx2020.com/ 301
+/docs/setup/deployment https://docs.byx2020.com/pure/guide/development 301
+/docs/setup/deployment/ https://docs.byx2020.com/pure/guide/development 301
+/docs/setup/configuration https://docs.byx2020.com/pure/guide/configuration 301
+/docs/setup/configuration/ https://docs.byx2020.com/pure/guide/configuration 301
+/docs/setup/getting-started https://docs.byx2020.com/pure/guide/getting-started 301
+/docs/setup/getting-started/ https://docs.byx2020.com/pure/guide/getting-started 301
+/docs/integrations/advanced https://docs.byx2020.com/pure/ 301
+/docs/integrations/advanced/ https://docs.byx2020.com/pure/ 301
+/docs/advanced/optimize https://docs.byx2020.com/pure/ 301
+/docs/advanced/optimize/ https://docs.byx2020.com/pure/ 301
+/docs/advanced/about https://docs.byx2020.com/pure/ 301
+/docs/advanced/about/ https://docs.byx2020.com/pure/ 301
+/docs/rss.xml https://docs.byx2020.com/ 301
+/integrations/advanced https://docs.byx2020.com/pure/ 301
+/integrations/advanced/ https://docs.byx2020.com/pure/ 301
+
+# --- 主站自身 ---
+/about/site https://www.byx2020.com/about 301
+/about/site/ https://www.byx2020.com/about 301
+/rss.xml https://www.byx2020.com/feed.xml 301
