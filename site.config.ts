@@ -97,9 +97,15 @@ export default defineSiteConfig({
   codeHeightLimit: 384,
   // 旧站文章列表按 publishDate 倒序，展示时优先用 updatedDate（归档按 updatedDate 优先分组并在页面内按年份倒序）
   orderBy: 'date',
-  // 阅读时长由主题 statistics 钩子按旧站 Astro Pure 算法计算（CJK 按字、200 词/分）
+  // 阅读时长与字数使用 Valaxy 原生 statistics，通过调整阅读速度尽量贴近旧站口径
   statistics: {
     enable: true,
+    readTime: {
+      speed: {
+        cn: 200,
+        en: 200,
+      },
+    },
   },
   mediumZoom: {
     enable: true,

@@ -315,7 +315,12 @@ markdown 分段落是需要空一行的。
 
 ---
 
-## 内嵌 Astro 组件
+## 交互组件与容器
 
-See [User Components](https://docs.byx2020.com/) and [Advanced Components](https://docs.byx2020.com/) for details.
+迁移到 Valaxy 后，示例改用 Valaxy 与 Pure 主题的原生能力：
+
+- 提示、警告、详情等容器使用 Valaxy 原生自定义容器（`::: tip`、`::: warning`、`::: details` 等）。
+- 需要交互演示时，可使用 `demo` 代码块挂载已注册的 Vue 组件。
+
+详细用法见[Valaxy Markdown 文档](https://valaxy.site/guide/markdown)与 [Pure 主题的 Markdown 与阅读体验](https://docs.byx2020.com/pure/guide/markdown)。
 

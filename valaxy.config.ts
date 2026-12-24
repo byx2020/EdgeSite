@@ -39,6 +39,11 @@ export default defineValaxyConfig<ThemeConfig>({
           link: 'https://github.com/byx2020',
           icon: 'i-ri-github-line',
         },
+        {
+          name: 'RSS',
+          link: '/atom.xml',
+          icon: 'i-ri-rss-line',
+        },
       ],
     },
 
