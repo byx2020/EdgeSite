@@ -8,6 +8,7 @@ dist-ssr/
 .vite-ssg-dist/
 .vite-ssg-temp/
 **/.valaxy/
+.wrangler/
 *.local
 temp/
 
