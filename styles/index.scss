@@ -1,22 +1,2 @@
-/* 站点级覆盖：Waline 评论主题与 Pure 语义变量对齐（旧站风格） */
-:root,
-html.dark {
-  --waline-theme-color: hsl(var(--pure-primary));
-  --waline-active-color: hsl(var(--pure-primary));
-  --waline-color: hsl(var(--pure-foreground));
-  --waline-bg-color: hsl(var(--pure-card));
-  --waline-bg-color-light: hsl(var(--pure-muted));
-  --waline-bg-color-hover: hsl(var(--pure-muted));
-  --waline-border-color: hsl(var(--pure-border));
-  --waline-disable-bgcolor: hsl(var(--pure-muted));
-  --waline-disable-color: hsl(var(--pure-muted-foreground));
-  --waline-code-bgcolor: hsl(var(--pure-muted));
-  --waline-info-color: hsl(var(--pure-muted-foreground));
-  --waline-info-bgcolor: hsl(var(--pure-muted));
-  --waline-badge-color: hsl(var(--pure-primary));
-  --waline-box-shadow: 0 10px 15px -3px rgb(39 39 42 / 0.08), 0 4px 6px -4px rgb(39 39 42 / 0.08);
-}
-
-.wl-meta {
-  display: none !important;
-}
+/* 评论区（Waline）基础主题已内置于主题 styles/waline.scss（对齐上游 astro-theme-pure），
+ * 亮/暗色随 Pure 语义变量自动切换；如需站点级微调，可在此覆盖 --waline-* 变量。 */

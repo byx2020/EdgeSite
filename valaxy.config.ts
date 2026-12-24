@@ -171,7 +171,6 @@ export default defineValaxyConfig<ThemeConfig>({
       pageview: true,
       comment: true,
       imageUploader: false,
-      showMeta: false,
       dark: 'html.dark',
       locale: {
         reaction0: '点赞',

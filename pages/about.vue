@@ -75,109 +75,111 @@ const headings = [
     </div>
 
     <div class="doc-layout">
-      <article class="doc-content markdown-body">
-        <h1 class="pure-page-title">
-          关于
-        </h1>
-        <PurePageInfo class="doc-page-info" />
-        <p class="pure-muted">
-          技术宅 / 创作者 <del>/ 群史官</del>
-        </p>
-        <p class="pure-muted">
-          一个兴趣使然的多领域业余创作者，致力于在互联网上留下更多有用的东西。<br>
-          本网站主要用于整理汇总我在网上各平台公开发布的文章和作品，目前仍在升级改造中，欢迎评论留言。
-        </p>
+      <div class="doc-main">
+        <article class="doc-content markdown-body">
+          <h1 class="pure-page-title">
+            关于
+          </h1>
+          <PurePageInfo class="doc-page-info" />
+          <p class="pure-muted">
+            技术宅 / 创作者 <del>/ 群史官</del>
+          </p>
+          <p class="pure-muted">
+            一个兴趣使然的多领域业余创作者，致力于在互联网上留下更多有用的东西。<br>
+            本网站主要用于整理汇总我在网上各平台公开发布的文章和作品，目前仍在升级改造中，欢迎评论留言。
+          </p>
 
-        <h2 id="hobbies">
-          兴趣爱好
-        </h2>
-        <ul class="hobby-list">
-          <li>
-            文字方面<br>
-            对文字的喜爱远大于视频图片，实体书和网络小说(<a href="https://h5.if.qidian.com/h5/share/bookListShare?bookListId=269173" target="_blank" rel="noopener">《边缘之书》</a>)都看得很多，同时也比较喜欢写长文，目前已在不同平台发布了数十篇千字以上的文章。
-          </li>
-          <li>
-            音乐方面<br>
-            只听纯音乐(<a href="https://music.163.com/#/playlist?id=619361927" target="_blank" rel="noopener">《边缘之声》</a>)。
-          </li>
-          <li>
-            游戏方面<br>
-            喜欢<a href="https://baike.baidu.com/item/%E5%8D%B3%E6%97%B6%E6%88%98%E7%95%A5%E6%B8%B8%E6%88%8F" target="_blank" rel="noopener">即时战略型(RTS)</a>游戏，曾经是铁锈战争的<a href="https://tieba.baidu.com/p/5965978202" target="_blank" rel="noopener">资深玩家</a>、<a href="https://tieba.baidu.com/p/5938086361" target="_blank" rel="noopener">手游汉化者</a>和<a href="https://tieba.baidu.com/p/6005547110" target="_blank" rel="noopener">地图作者</a>，后面又成为了红色警戒2的<a href="http://bbs.ra2ol.com/mapcenter/author.php?aid=68" target="_blank" rel="noopener">地图作者</a>，只是目前很少玩游戏了。
-          </li>
-          <li>
-            其他方面<br>
-            曾经搭建过几个月的游戏服务器和个人网盘，也做过一段时间的<a href="https://tieba.baidu.com/p/6470577673" target="_blank" rel="noopener">重庆疫情分布图</a>、<a href="https://tieba.baidu.com/p/6281260582" target="_blank" rel="noopener">上帝流作品资源整理</a>和<a href="https://tieba.baidu.com/p/6281267640" target="_blank" rel="noopener">神探狄仁杰资源整理</a>，但都因为各方面的原因而中断，目前大概只剩<a href="https://docs.byx2020.com/" target="_blank" rel="noopener">QQ机器人</a>还在持续维护和更新。
-          </li>
-          <li>
-            信息搬运<br>
-            <details class="doc-details">
-              <summary>“喜欢往群聊里转发一些自己觉得比较有趣的信息”</summary>
-              <div class="doc-details-img">
-                <img src="/images/嘉然支持搬史.webp" alt="嘉然支持搬史" loading="lazy">
-              </div>
-            </details>
-          </li>
-        </ul>
+          <h2 id="hobbies">
+            兴趣爱好
+          </h2>
+          <ul class="hobby-list">
+            <li>
+              文字方面<br>
+              对文字的喜爱远大于视频图片，实体书和网络小说(<a href="https://h5.if.qidian.com/h5/share/bookListShare?bookListId=269173" target="_blank" rel="noopener">《边缘之书》</a>)都看得很多，同时也比较喜欢写长文，目前已在不同平台发布了数十篇千字以上的文章。
+            </li>
+            <li>
+              音乐方面<br>
+              只听纯音乐(<a href="https://music.163.com/#/playlist?id=619361927" target="_blank" rel="noopener">《边缘之声》</a>)。
+            </li>
+            <li>
+              游戏方面<br>
+              喜欢<a href="https://baike.baidu.com/item/%E5%8D%B3%E6%97%B6%E6%88%98%E7%95%A5%E6%B8%B8%E6%88%8F" target="_blank" rel="noopener">即时战略型(RTS)</a>游戏，曾经是铁锈战争的<a href="https://tieba.baidu.com/p/5965978202" target="_blank" rel="noopener">资深玩家</a>、<a href="https://tieba.baidu.com/p/5938086361" target="_blank" rel="noopener">手游汉化者</a>和<a href="https://tieba.baidu.com/p/6005547110" target="_blank" rel="noopener">地图作者</a>，后面又成为了红色警戒2的<a href="http://bbs.ra2ol.com/mapcenter/author.php?aid=68" target="_blank" rel="noopener">地图作者</a>，只是目前很少玩游戏了。
+            </li>
+            <li>
+              其他方面<br>
+              曾经搭建过几个月的游戏服务器和个人网盘，也做过一段时间的<a href="https://tieba.baidu.com/p/6470577673" target="_blank" rel="noopener">重庆疫情分布图</a>、<a href="https://tieba.baidu.com/p/6281260582" target="_blank" rel="noopener">上帝流作品资源整理</a>和<a href="https://tieba.baidu.com/p/6281267640" target="_blank" rel="noopener">神探狄仁杰资源整理</a>，但都因为各方面的原因而中断，目前大概只剩<a href="https://docs.byx2020.com/" target="_blank" rel="noopener">QQ机器人</a>还在持续维护和更新。
+            </li>
+            <li>
+              信息搬运<br>
+              <details class="doc-details">
+                <summary>“喜欢往群聊里转发一些自己觉得比较有趣的信息”</summary>
+                <div class="doc-details-img">
+                  <img src="/images/嘉然支持搬史.webp" alt="嘉然支持搬史" loading="lazy">
+                </div>
+              </details>
+            </li>
+          </ul>
 
-        <h2 id="gossips">
-          碎片信息
-        </h2>
-        <details v-for="item in fragments" :key="item.title" class="doc-details">
-          <summary>{{ item.title }}</summary>
-          <p v-html="item.content" />
-        </details>
+          <h2 id="gossips">
+            碎片信息
+          </h2>
+          <details v-for="item in fragments" :key="item.title" class="doc-details">
+            <summary>{{ item.title }}</summary>
+            <p v-html="item.content" />
+          </details>
 
-        <h2 id="social-networks">
-          其他平台
-        </h2>
-        <p>
-          下面为我(曾经)比较常去的一些社区论坛和平台，也欢迎在这些地方浏览我的文章和作品。
-        </p>
+          <h2 id="social-networks">
+            其他平台
+          </h2>
+          <p>
+            下面为我(曾经)比较常去的一些社区论坛和平台，也欢迎在这些地方浏览我的文章和作品。
+          </p>
 
-        <section v-for="group in platformGroups" :key="group.title" class="platform-group">
-          <h3 class="platform-group-title">
-            {{ group.title }}
-          </h3>
-          <div class="platform-grid">
-            <a
-              v-for="tool in group.tools"
-              :key="tool.name"
-              class="platform-card"
-              :href="tool.href"
-              target="_blank"
-              rel="noopener"
-            >
-              <img class="platform-icon" :src="tool.icon" :alt="tool.name" width="40" height="40" loading="lazy">
-              <span class="platform-info">
-                <span class="platform-name">{{ tool.name }}</span>
-                <span class="platform-desc">{{ tool.description }}</span>
-              </span>
-            </a>
-          </div>
-        </section>
+          <section v-for="group in platformGroups" :key="group.title" class="platform-group">
+            <h3 class="platform-group-title">
+              {{ group.title }}
+            </h3>
+            <div class="platform-grid">
+              <a
+                v-for="tool in group.tools"
+                :key="tool.name"
+                class="platform-card"
+                :href="tool.href"
+                target="_blank"
+                rel="noopener"
+              >
+                <img class="platform-icon" :src="tool.icon" :alt="tool.name" width="40" height="40" loading="lazy">
+                <span class="platform-info">
+                  <span class="platform-name">{{ tool.name }}</span>
+                  <span class="platform-desc">{{ tool.description }}</span>
+                </span>
+              </a>
+            </div>
+          </section>
 
-        <h2 id="about-blog">
-          关于本站
-        </h2>
-        <p>网站历史：</p>
-        <ul class="timeline">
-          <li v-for="item in timeline" :key="item.date" class="timeline-item">
-            <span class="timeline-date">{{ item.date }}</span>
-            <span class="timeline-content" v-html="item.html" />
-          </li>
-        </ul>
-        <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
-        <ul>
-          <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://www.spaceship.com/zh/" target="_blank" rel="noopener">SpaceShip</a></li>
-          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a></li>
-          <li>网站托管：<a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://vercel.com/" target="_blank" rel="noopener">Vercel</a></li>
-          <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a> + <a href="https://neon.com/" target="_blank" rel="noopener">NEON</a></li>
-        </ul>
+          <h2 id="about-blog">
+            关于本站
+          </h2>
+          <p>网站历史：</p>
+          <ul class="timeline">
+            <li v-for="item in timeline" :key="item.date" class="timeline-item">
+              <span class="timeline-date">{{ item.date }}</span>
+              <span class="timeline-content" v-html="item.html" />
+            </li>
+          </ul>
+          <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
+          <ul>
+            <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://www.spaceship.com/zh/" target="_blank" rel="noopener">SpaceShip</a></li>
+            <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a></li>
+            <li>网站托管：<a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://vercel.com/" target="_blank" rel="noopener">Vercel</a></li>
+            <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a> + <a href="https://neon.com/" target="_blank" rel="noopener">NEON</a></li>
+          </ul>
+        </article>
 
         <section v-if="siteConfig.comment.enable" class="doc-comments" aria-label="评论区">
           <PureComment />
         </section>
-      </article>
+      </div>
 
       <aside class="doc-aside" aria-label="页面目录">
         <div class="doc-aside-sticky">
@@ -211,6 +213,10 @@ const headings = [
   grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
   margin-top: 1.5rem;
+}
+
+.doc-main {
+  min-width: 0;
 }
 
 .doc-content {

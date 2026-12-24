@@ -64,96 +64,98 @@ const headings = [
     </div>
 
     <div class="doc-layout">
-      <article class="doc-content markdown-body">
-        <h1 class="pure-page-title">
-          友链
-        </h1>
-        <PurePageInfo class="doc-page-info" />
-        <p class="pure-muted">
-          怎么可能有顺序呢，当然是随机的~
-        </p>
-
-        <h2 id="common-links">
-          友情链接
-        </h2>
-        <div class="friend-grid">
-          <a
-            v-for="friend in friends"
-            :key="friend.link"
-            class="friend-card"
-            :href="friend.link"
-            target="_blank"
-            rel="noopener"
-          >
-            <img class="friend-avatar" :src="friend.avatar" :alt="friend.name" width="56" height="56" loading="lazy">
-            <span class="friend-info">
-              <span class="friend-name">{{ friend.name }}</span>
-              <span class="friend-intro">{{ friend.intro }}</span>
-            </span>
-          </a>
-        </div>
-
-        <details class="doc-details">
-          <summary>失效链接</summary>
+      <div class="doc-main">
+        <article class="doc-content markdown-body">
+          <h1 class="pure-page-title">
+            友链
+          </h1>
+          <PurePageInfo class="doc-page-info" />
           <p class="pure-muted">
-            暂无内容。
+            怎么可能有顺序呢，当然是随机的~
           </p>
-        </details>
 
-        <details class="doc-details">
-          <summary>友链历史簿</summary>
-          <ul class="timeline">
-            <li v-for="item in logbook" :key="item.content" class="timeline-item">
-              <span class="timeline-date">{{ item.date }}</span>
-              <span class="timeline-content">{{ item.content }}</span>
-            </li>
+          <h2 id="common-links">
+            友情链接
+          </h2>
+          <div class="friend-grid">
+            <a
+              v-for="friend in friends"
+              :key="friend.link"
+              class="friend-card"
+              :href="friend.link"
+              target="_blank"
+              rel="noopener"
+            >
+              <img class="friend-avatar" :src="friend.avatar" :alt="friend.name" width="56" height="56" loading="lazy">
+              <span class="friend-info">
+                <span class="friend-name">{{ friend.name }}</span>
+                <span class="friend-intro">{{ friend.intro }}</span>
+              </span>
+            </a>
+          </div>
+
+          <details class="doc-details">
+            <summary>失效链接</summary>
+            <p class="pure-muted">
+              暂无内容。
+            </p>
+          </details>
+
+          <details class="doc-details">
+            <summary>友链历史簿</summary>
+            <ul class="timeline">
+              <li v-for="item in logbook" :key="item.content" class="timeline-item">
+                <span class="timeline-date">{{ item.date }}</span>
+                <span class="timeline-content">{{ item.content }}</span>
+              </li>
+            </ul>
+          </details>
+
+          <h2 id="special-links">
+            特殊链接
+          </h2>
+          <div class="friend-grid">
+            <a
+              v-for="link in specialLinks"
+              :key="link.link"
+              class="friend-card"
+              :href="link.link"
+              target="_blank"
+              rel="noopener"
+            >
+              <img class="friend-avatar" :src="link.avatar" :alt="link.name" width="56" height="56" loading="lazy">
+              <span class="friend-info">
+                <span class="friend-name">{{ link.name }}</span>
+                <span class="friend-intro">{{ link.intro }}</span>
+              </span>
+            </a>
+          </div>
+
+          <h2 id="apply-links">
+            申请友链
+          </h2>
+          <p>本站信息（点击复制）：</p>
+          <blockquote class="apply-tip">
+            <template v-for="item in applyTip" :key="item.name">
+              <span class="apply-tip-name">{{ item.name }}：</span>
+              <samp class="apply-tip-value" role="button" tabindex="0" @click="copyValue(item.val)" @keydown.enter="copyValue(item.val)">{{ item.val }}</samp>
+            </template>
+          </blockquote>
+          <p>
+            可通过下方留言或 <a href="https://github.com/byx2020/EdgeSite/blob/valaxy/pages/links.vue" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
+          </p>
+          <ul>
+            <li>在你的网站上推荐了本站链接</li>
+            <li>站点可访问且拥有正式域名</li>
+            <li>至少五篇原创文章且最近一年更新过</li>
+            <li>内容不违反国家法律</li>
           </ul>
-        </details>
-
-        <h2 id="special-links">
-          特殊链接
-        </h2>
-        <div class="friend-grid">
-          <a
-            v-for="link in specialLinks"
-            :key="link.link"
-            class="friend-card"
-            :href="link.link"
-            target="_blank"
-            rel="noopener"
-          >
-            <img class="friend-avatar" :src="link.avatar" :alt="link.name" width="56" height="56" loading="lazy">
-            <span class="friend-info">
-              <span class="friend-name">{{ link.name }}</span>
-              <span class="friend-intro">{{ link.intro }}</span>
-            </span>
-          </a>
-        </div>
-
-        <h2 id="apply-links">
-          申请友链
-        </h2>
-        <p>本站信息（点击复制）：</p>
-        <blockquote class="apply-tip">
-          <template v-for="item in applyTip" :key="item.name">
-            <span class="apply-tip-name">{{ item.name }}：</span>
-            <samp class="apply-tip-value" role="button" tabindex="0" @click="copyValue(item.val)" @keydown.enter="copyValue(item.val)">{{ item.val }}</samp>
-          </template>
-        </blockquote>
-        <p>
-          可通过下方留言或 <a href="https://github.com/byx2020/EdgeSite/blob/valaxy/pages/links.vue" target="_blank" rel="noopener">提交 PR</a> 申请友链。申请说明：<br>
-        </p>
-        <ul>
-          <li>在你的网站上推荐了本站链接</li>
-          <li>站点可访问且拥有正式域名</li>
-          <li>至少五篇原创文章且最近一年更新过</li>
-          <li>内容不违反国家法律</li>
-        </ul>
+        </article>
 
         <section v-if="siteConfig.comment.enable" class="doc-comments" aria-label="评论区">
           <PureComment />
         </section>
-      </article>
+      </div>
 
       <aside class="doc-aside" aria-label="页面目录">
         <div class="doc-aside-sticky">
@@ -193,6 +195,10 @@ const headings = [
   grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
   margin-top: 1.5rem;
+}
+
+.doc-main {
+  min-width: 0;
 }
 
 .doc-content {
