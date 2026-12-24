@@ -99,12 +99,12 @@ export default defineValaxyConfig<ThemeConfig>({
       quote: {
         enable: true,
         server: '/quotes.json',
-        fallback: ['众星罗列夜明深，岩点孤灯月未沉'],
+        fallback: ['唯见月寒日暖，来煎人寿'],
       },
       about: {
         title: '关于',
         paragraphs: [
-          '技术宅 / 创作者 <del>/ 信息搬运者(Q群限定)</del>',
+          '技术宅 / 创作者 <del>/ 群史官</del>',
           '一个兴趣使然的多领域业余创作者，致力于在互联网上留下更多有用的东西。<br>本网站主要用于整理汇总我在网上各平台公开发布的文章和作品，目前仍在升级改造中，欢迎评论留言。',
         ],
         moreText: '更多我的信息',

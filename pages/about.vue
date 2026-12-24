@@ -40,12 +40,12 @@ const platformGroups = [
   {
     title: '影音娱乐',
     tools: [
-      { name: '起点读书', description: '章评数：133', href: 'https://my.qidian.com/user/191356014', icon: '/icons/platform/起点读书.svg' },
+      { name: '起点读书', description: '章评数：135', href: 'https://my.qidian.com/user/191356014', icon: '/icons/platform/起点读书.svg' },
       { name: '网易云音乐', description: '歌单数：11', href: 'https://music.163.com/#/playlist?id=619361927', icon: '/icons/platform/网易云音乐.svg' },
       { name: '哔哩哔哩', description: '视频数：3', href: 'https://space.bilibili.com/143571804', icon: '/icons/platform/哔哩哔哩.svg' },
-      { name: 'Steam', description: '游戏数：45', href: 'https://steamcommunity.com/id/byx2020/', icon: '/icons/platform/steam.svg' },
+      { name: 'Steam', description: '游戏数：47', href: 'https://steamcommunity.com/id/byx2020/', icon: '/icons/platform/steam.svg' },
       { name: '红警战网(地图作者)', description: '地图数：23', href: 'https://bbs.ra2ol.com/mapcenter/author.php?aid=68', icon: '/icons/platform/ra2.svg' },
-      { name: 'QQ机器人(EdgeCloud)', description: '功能数：67', href: 'https://docs.byx2020.com/', icon: '/icons/platform/机器人.svg' },
+      { name: 'QQ机器人(EdgeCloud)', description: '功能数：69', href: 'https://docs.byx2020.com/', icon: '/icons/platform/机器人.svg' },
     ],
   },
 ]
@@ -54,7 +54,7 @@ const timeline = [
   { date: '2020-05-02', html: '网站诞生，基于 <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> 框架的 <a href="https://github.com/YunYouJun/hexo-theme-yun" target="_blank" rel="noopener">Yun</a> 主题构建' },
   { date: '2020-11-12', html: '更换网站域名为 <a href="https://www.byx2020.com" target="_blank" rel="noopener">byx2020.com</a>' },
   { date: '2025-10-02', html: '网站改版，基于 <a href="https://astro.build/" target="_blank" rel="noopener">Astro</a> 框架的 <a href="https://github.com/cworld1/astro-theme-pure" target="_blank" rel="noopener">Pure</a> 主题完全重构' },
-  { date: '2026-12-22', html: '网站再次改版，迁移至 <a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> 框架的 <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Valaxy Theme Pure</a> 主题' },
+  { date: '2026-12-22', html: '网站框架更换，迁移 <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a> 主题到 <a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> 框架' },
 ]
 
 const headings = [
@@ -80,7 +80,7 @@ const headings = [
           关于
         </h1>
         <p class="pure-muted">
-          技术宅 / 创作者 <del>/ 信息搬运者(Q群限定)</del>
+          技术宅 / 创作者 <del>/ 群史官</del>
         </p>
         <p class="pure-muted">
           一个兴趣使然的多领域业余创作者，致力于在互联网上留下更多有用的东西。<br>
@@ -167,10 +167,10 @@ const headings = [
         </ul>
         <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
         <ul>
-          <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">Cloudflare</a></li>
-          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Valaxy Theme Pure</a></li>
-          <li>网站托管：<a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Workers</a></li>
-          <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a></li>
+          <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://www.spaceship.com/zh/" target="_blank" rel="noopener">SpaceShip</a></li>
+          <li>框架主题：<a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> + <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a></li>
+          <li>网站托管：<a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://vercel.com/" target="_blank" rel="noopener">Vercel</a></li>
+          <li>评论系统：<a href="https://waline.js.org" target="_blank" rel="noopener">Waline</a> + <a href="https://neon.com/" target="_blank" rel="noopener">NEON</a></li>
         </ul>
 
         <section v-if="siteConfig.comment.enable" class="doc-comments" aria-label="评论区">
