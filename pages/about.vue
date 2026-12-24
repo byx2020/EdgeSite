@@ -79,6 +79,7 @@ const headings = [
         <h1 class="pure-page-title">
           关于
         </h1>
+        <PurePageInfo class="doc-page-info" />
         <p class="pure-muted">
           技术宅 / 创作者 <del>/ 群史官</del>
         </p>
@@ -218,6 +219,15 @@ const headings = [
 
 .doc-content h1.pure-page-title {
   margin-top: 0;
+  margin-bottom: 0;
+}
+
+.doc-content :deep(.doc-page-info) {
+  margin-top: 0;
+}
+
+.doc-content :deep(.doc-page-info) + p {
+  margin-top: 3.25rem;
 }
 
 .doc-aside {
@@ -429,6 +439,10 @@ const headings = [
 }
 
 @media (min-width: 640px) {
+  .doc-content h1.pure-page-title {
+    margin-bottom: 0.5rem;
+  }
+
   .platform-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
