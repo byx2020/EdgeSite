@@ -40,3 +40,7 @@
 /about/site https://www.byx2020.com/about 301
 /about/site/ https://www.byx2020.com/about 301
 /rss.xml https://www.byx2020.com/feed.xml 301
+
+# --- 站点校验文件（200 代理，避免 .html 被 auto-trailing-slash 307 重定向） ---
+/baidu_verify_codeva-Smp1tWHpVJ.html /baidu_verify_codeva-Smp1tWHpVJ.txt 200
+/ByteDanceVerify.html /ByteDanceVerify.txt 200
