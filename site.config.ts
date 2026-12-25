@@ -20,9 +20,9 @@ export default defineSiteConfig({
       message: '众星罗列夜明深，岩点孤灯月未沉',
     },
   },
-  favicon: '/favicon/favicon.ico',
+  favicon: '/favicon/icon-small.svg',
   feed: {
-    favicon: '/favicon/favicon.ico',
+    favicon: '/favicon/apple-touch-icon.png',
   },
   social: [
     {

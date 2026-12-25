@@ -26,7 +26,7 @@ const applyTip = [
   { name: '名称', val: '边缘星云' },
   { name: '简介', val: '边缘星2020的个人网站，记录个人文章、作品整理与项目分享等内容' },
   { name: '链接', val: 'https://www.byx2020.com/' },
-  { name: '头像', val: 'https://www.byx2020.com/favicon/favicon.ico' },
+  { name: '头像', val: 'https://www.byx2020.com/favicon/apple-touch-icon.png' },
 ]
 
 const toast = ref('')
