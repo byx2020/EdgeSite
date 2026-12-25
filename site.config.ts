@@ -10,6 +10,10 @@ export default defineSiteConfig({
     ogImage: '/images/social-card.png',
   },
   timezone: 'Asia/Shanghai',
+  frontmatter: {
+    // 文章超过该时长未更新时显示过期提示（毫秒）；单篇可在 frontmatter 用 time_warning 覆盖，false 关闭
+    time_warning: 180 * 24 * 60 * 60 * 1000,
+  },
   author: {
     name: '边缘星2020',
     email: 'byx2020@outlook.es',
