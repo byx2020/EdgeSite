@@ -51,10 +51,10 @@ const platformGroups = [
 ]
 
 const timeline = [
-  { date: '2020-05-02', html: '网站诞生，基于 <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> 框架的 <a href="https://github.com/YunYouJun/hexo-theme-yun" target="_blank" rel="noopener">Yun</a> 主题构建' },
-  { date: '2020-11-12', html: '更换网站域名为 <a href="https://www.byx2020.com" target="_blank" rel="noopener">byx2020.com</a>' },
-  { date: '2025-10-02', html: '网站改版，基于 <a href="https://astro.build/" target="_blank" rel="noopener">Astro</a> 框架的 <a href="https://github.com/cworld1/astro-theme-pure" target="_blank" rel="noopener">Pure</a> 主题完全重构' },
-  { date: '2026-12-22', html: '网站框架更换，迁移 <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a> 主题到 <a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> 框架' },
+  { date: '2020-05-02', content: '网站诞生，基于 <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> 框架的 <a href="https://github.com/YunYouJun/hexo-theme-yun" target="_blank" rel="noopener">Yun</a> 主题构建' },
+  { date: '2020-11-12', content: '更换网站域名为 <a href="https://www.byx2020.com" target="_blank" rel="noopener">byx2020.com</a>' },
+  { date: '2025-10-02', content: '网站改版，基于 <a href="https://astro.build/" target="_blank" rel="noopener">Astro</a> 框架的 <a href="https://github.com/cworld1/astro-theme-pure" target="_blank" rel="noopener">Pure</a> 主题完全重构' },
+  { date: '2026-12-22', content: '网站框架更换，迁移 <a href="https://docs.byx2020.com/pure/" target="_blank" rel="noopener">Pure</a> 主题到 <a href="https://valaxy.site/" target="_blank" rel="noopener">Valaxy</a> 框架' },
 ]
 
 const headings = [
@@ -161,12 +161,7 @@ const headings = [
             关于本站
           </h2>
           <p>网站历史：</p>
-          <ul class="timeline">
-            <li v-for="item in timeline" :key="item.date" class="timeline-item">
-              <span class="timeline-date">{{ item.date }}</span>
-              <span class="timeline-content" v-html="item.html" />
-            </li>
-          </ul>
+          <PureTimeline :events="timeline" />
           <p>本网站当前使用了以下项目/服务商的资源与技术支持：</p>
           <ul>
             <li>域名服务：<a href="https://www.cloudflare.com/" target="_blank" rel="noopener">CloudFlare</a> + <a href="https://www.spaceship.com/zh/" target="_blank" rel="noopener">SpaceShip</a></li>
@@ -278,7 +273,7 @@ const headings = [
 }
 
 .hobby-list :deep(li),
-.doc-content > ul:not(.timeline) li {
+.doc-content > ul li {
   margin-bottom: 0.75rem;
   line-height: 1.8;
 }
@@ -398,44 +393,6 @@ const headings = [
 .platform-desc {
   color: hsl(var(--pure-muted-foreground));
   font-size: 0.75rem;
-}
-
-.timeline {
-  position: relative;
-  margin: 0.75rem 0 1.25rem;
-  padding: 0 0 0 1rem;
-  border-left: 2px solid hsl(var(--pure-border));
-  list-style: none;
-}
-
-.timeline-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  padding-bottom: 1rem;
-}
-
-.timeline-item::before {
-  position: absolute;
-  top: 0.45rem;
-  left: -1.35rem;
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 9999px;
-  background-color: hsl(var(--pure-primary));
-  content: '';
-}
-
-.timeline-date {
-  color: hsl(var(--pure-muted-foreground));
-  font-size: 0.75rem;
-}
-
-.timeline-content {
-  color: hsl(var(--pure-foreground));
-  font-size: 0.875rem;
-  line-height: 1.6;
 }
 
 .doc-comments {

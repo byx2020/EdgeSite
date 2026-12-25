@@ -103,12 +103,7 @@ const headings = [
 
           <details class="doc-details">
             <summary>友链历史簿</summary>
-            <ul class="timeline">
-              <li v-for="item in logbook" :key="item.content" class="timeline-item">
-                <span class="timeline-date">{{ item.date }}</span>
-                <span class="timeline-content">{{ item.content }}</span>
-              </li>
-            </ul>
+            <PureTimeline :events="logbook" />
           </details>
 
           <h2 id="special-links">
@@ -378,44 +373,6 @@ const headings = [
 
 .apply-tip-value:hover {
   color: hsl(var(--pure-primary));
-}
-
-.timeline {
-  position: relative;
-  margin: 0.75rem 0 0;
-  padding: 0 0 0 0.75rem;
-  border-left: 2px solid hsl(var(--pure-border));
-  list-style: none;
-}
-
-.timeline-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  padding-bottom: 0.75rem;
-}
-
-.timeline-item::before {
-  position: absolute;
-  top: 0.45rem;
-  left: -1.1rem;
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 9999px;
-  background-color: hsl(var(--pure-primary));
-  content: '';
-}
-
-.timeline-date {
-  color: hsl(var(--pure-muted-foreground));
-  font-size: 0.75rem;
-}
-
-.timeline-content {
-  color: hsl(var(--pure-foreground));
-  font-size: 0.875rem;
-  line-height: 1.6;
 }
 
 .doc-comments {
