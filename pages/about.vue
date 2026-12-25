@@ -63,6 +63,7 @@ const headings = [
   { id: 'social-networks', text: '其他平台' },
   { id: 'about-blog', text: '关于本站' },
 ]
+const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`, level: 2 }))
 </script>
 
 <template>
@@ -178,25 +179,14 @@ const headings = [
 
       <aside class="doc-aside" aria-label="页面目录">
         <div class="doc-aside-sticky">
-          <div class="doc-toc-title">
-            目录
-          </div>
-          <ul class="doc-toc-list">
-            <li v-for="item in headings" :key="item.id">
-              <a :href="`#${item.id}`">{{ item.text }}</a>
-            </li>
-          </ul>
+          <PureTOC :headers="tocHeaders" />
         </div>
       </aside>
     </div>
 
-    <PureTOCDrawer :enabled="headings.length > 0">
+    <PureTOCDrawer :enabled="tocHeaders.length > 0">
       <template #default="{ close }">
-        <ul class="doc-toc-list">
-          <li v-for="item in headings" :key="item.id">
-            <a :href="`#${item.id}`" @click="close">{{ item.text }}</a>
-          </li>
-        </ul>
+        <PureTOC :headers="tocHeaders" :show-title="false" @select="close" />
       </template>
     </PureTOCDrawer>
   </main>
@@ -238,38 +228,6 @@ const headings = [
 .doc-aside-sticky {
   position: sticky;
   top: 6rem;
-}
-
-.doc-toc-title {
-  margin-bottom: 0.75rem;
-  color: hsl(var(--pure-foreground));
-  font-size: 0.875rem;
-  font-weight: 500;
-}
-
-.doc-toc-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0 0 0 0.75rem;
-  border-left: 1px solid hsl(var(--pure-border));
-  list-style: none;
-}
-
-.doc-toc-list a {
-  display: block;
-  padding: 0.125rem 0.5rem;
-  border-radius: 0.5rem;
-  color: hsl(var(--pure-muted-foreground));
-  font-size: 0.875rem;
-  text-decoration: none;
-  transition: color 0.2s ease, background-color 0.2s ease;
-}
-
-.doc-toc-list a:hover {
-  color: hsl(var(--pure-primary));
-  background-color: hsl(var(--pure-primary) / 0.1);
 }
 
 .hobby-list :deep(li),
