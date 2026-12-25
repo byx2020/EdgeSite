@@ -27,9 +27,9 @@ language: '中文'
 | Bing搜索 | 支持(可自动嗅探) | 成功 | 70 |
 | 百度搜索 | 仅限备案网站支持 | 成功 | 1 |
 | 头条搜索(字节系) | 支持 | 成功 | 1 |
-| 搜狗搜索(腾讯系) | <font color="red">不支持</font> | <font color="red">失败</font> | <font color="red">0</font> |
-| 神马搜索(阿里系) | 支持 | <font color="red">失败</font> | <font color="red">0</font> |
-| 360搜索 | 支持 | <font color="red">失败</font> | <font color="red">0</font> |
+| 搜狗搜索(腾讯系) | <span style="color: red">不支持</span> | <span style="color: red">失败</span> | <span style="color: red">0</span> |
+| 神马搜索(阿里系) | 支持 | <span style="color: red">失败</span> | <span style="color: red">0</span> |
+| 360搜索 | 支持 | <span style="color: red">失败</span> | <span style="color: red">0</span> |
 
 从上表里面可以看到，Google和Bing对于个人网站的收录是最友好的，不仅收录数量多，而且收录速度也比较快，只能说难怪是全球使用最广泛的两大搜索引擎，  
 ![](image/Google.webp)
@@ -58,7 +58,7 @@ language: '中文'
 另外头条搜索似乎也只会收录主站链接，其他子页面不会收录，可能国内搜索引擎对于小个人网站都是这样吧。
 ![](image/头条搜索结果.webp)
 
-::: details 附：以上各搜索引擎站长平台链接
+<PureCollapse title="附：以上各搜索引擎站长平台链接">
 
 Google搜索站长平台：https://search.google.com/search-console
 
@@ -74,6 +74,6 @@ Bing搜索站长平台：https://www.bing.com/webmasters
 
 360搜索站长平台：https://zhanzhang.so.com/sitetool/sitemap
 
-:::
+</PureCollapse>
 
 

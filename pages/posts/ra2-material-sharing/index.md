@@ -9,14 +9,14 @@ heroImage: { src: 'image/ra2-material-sharing_600x200.webp', color: '#D9483B' }
 language: '中文'
 ---
 
-::: tip 提示
+<PureAside type="tip" title="提示">
 
 本文首发于RA2DIY论坛和红警任务之家论坛：  
 [https://bbs.ra2diy.com/forum.php?mod=viewthread&tid=21688](https://bbs.ra2diy.com/forum.php?mod=viewthread&tid=21688)  
 [https://www.pkuit.com/forum.php?mod=viewthread&tid=205485](http://www.pkuit.com/forum.php?mod=viewthread&tid=205485)  
 不过本网站的排版更佳，更适合阅读，以下为正文内容
 
-:::
+</PureAside>
 
 ![跳舞嘉然广告](https://kjimg10.360buyimg.com/imgzone/jfs/t1/182891/11/32465/1323673/64037255F8172d3f0/13740686a72c2734.gif)
 

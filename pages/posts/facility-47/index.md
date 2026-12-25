@@ -10,16 +10,16 @@ heroImage: { src: 'image/主界面_cr_600x200.webp', color: '#0376f8ff' }
 language: '中文'
 ---
 
-::: tip 提示
+<PureAside type="tip" title="提示">
 
 本文首发于百度贴吧：https://tieba.baidu.com/p/5542213291  
 不过本网站的排版更佳，更适合阅读，以下为正文内容
 
-:::
+</PureAside>
 
 ![](image/主界面.webp)
 
-::: info 詹恩的日志
+<PureAside type="note" title="詹恩的日志">
 
 1977年07月11日  
 我有一个非常了不起的发现。去年我们在基地下方发现了一个冰下湖。之前从未有人发现这些湖，更没想到其中会有生命的存在。我现在已经发现了之前从未被人类发现过的超过100种细菌。  
@@ -30,9 +30,9 @@ language: '中文'
 ![](image/冰窟.webp)
 ![](image/冰洞.webp)
 
-:::
+</PureAside>
 
-::: info 安德烈亚斯·伍尔夫的日志
+<PureAside type="note" title="安德烈亚斯·伍尔夫的日志">
 
 1977年07月24日  
 阿卡塔斯，世界处于领先地位的药物研究公司，以丰厚的薪水邀请我帮助他们进行药物研究。不过遗憾的是，药物研究是在地球上最大的荒漠：南极洲上进行的。  
@@ -41,9 +41,9 @@ language: '中文'
 我非常期待与他的会面，因为我终于能辨明他是否真如各大报纸所称的那样无私高尚。
 ![](image/47号车.webp)
 
-:::
+</PureAside>
 
-::: info 詹恩的日志
+<PureAside type="note" title="詹恩的日志">
 
 1977年09月22日  
 今年是对于我们身处47号设施的全体人员来说非常有意思的一年。  
@@ -56,9 +56,9 @@ language: '中文'
 我已经向总部递交了继续留在基地的申请。
 ![](image/卧室.webp)
 
-:::
+</PureAside>
 
-::: info 茱莉亚的日志
+<PureAside type="note" title="茱莉亚的日志">
 
 1977年09月28日  
 在英格兰度过了一个美好又温暖的夏天后，我几乎已经忘了这里有多么的寒冷。  
@@ -66,9 +66,9 @@ language: '中文'
 我真是不知道詹恩是怎么撑过整个冬天的。他脸色苍白枯槁得可怕，但他看到我归来后露出的微笑还是那样温暖。  
 我离开的时候非常想念他。不管别人是怎么评价他的，我都认为他是一个好人。如果没有他这种为了帮助他人甘愿牺牲一切的人，那这个世界将会多么糟糕。
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：伍尔夫，安德烈亚斯(awolf@f47.net)  
 至：布罗迪·本杰明(bbrody@f47.net)  
@@ -79,9 +79,9 @@ language: '中文'
 ——安德烈亚斯
 ![](image/楼顶.webp)
 
-:::
+</PureAside>
 
-::: info 医务室报告
+<PureAside type="note" title="医务室报告">
 
 1977年11月30日  
 今天本杰明在外修车的时候被严重晒伤，我对他进行了治疗。  
@@ -95,9 +95,9 @@ language: '中文'
 茱莉亚·文森特博士
 ![](image/室外脚印.webp)
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：文森特，茱莉娅(jvincent@f47.net)  
 至：米勒，艾略特(emiller@f47.net)，恩格尔曼，詹恩(jengelmann@ f47.net)  
@@ -106,9 +106,9 @@ language: '中文'
 我认为也许我们可以在气象气球上连接一些彩灯，然后去屋顶喝点小酒。你们觉得怎么样？
 ![](image/楼顶塔吊.webp)
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：米勒，艾略特(emiller@f47.net)  
 至：[所有]  
@@ -120,9 +120,9 @@ language: '中文'
 ![](image/客厅.webp)
 ![](image/日历五月.webp)
 
-:::
+</PureAside>
 
-::: info 安德烈亚斯·伍尔夫的日志
+<PureAside type="note" title="安德烈亚斯·伍尔夫的日志">
 
 1978年01月21日  
 不得不承认，与恩格尔曼博士一起工作确实是一种难得的体验。  
@@ -135,9 +135,9 @@ language: '中文'
 ![](image/H.webp)
 ![](image/F9.webp)
 
-:::
+</PureAside>
 
-::: info 信件
+<PureAside type="note" title="信件">
 
 FAO组织詹恩·恩格尔曼博士  
 47号设施  
@@ -150,9 +150,9 @@ FAO组织詹恩·恩格尔曼博士
 真诚的，瑞秋·常  
 阿卡塔斯员工联络员
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：米勒，艾略特(emiller@f47.net)  
 至：布罗迪·本杰明(bbrody@f47.net)，伍尔夫，安德烈亚斯(awolf@f47.net)  
@@ -162,9 +162,9 @@ FAO组织詹恩·恩格尔曼博士
 伙计们，他究竟怎么了啊？本，你要不要给他吃个你那种魔法糖果？我觉得这可怜的家伙需要休息一下了。
 ![](image/上坡.webp)
 
-:::
+</PureAside>
 
-::: info 信件
+<PureAside type="note" title="信件">
 
 1978年05月18日  
 亲爱的弟弟，  
@@ -173,18 +173,18 @@ FAO组织詹恩·恩格尔曼博士
 诚挚的，你的爱姊，爱丽丝
 ![](image/信.webp)
 
-:::
+</PureAside>
 
-::: info 实验室报告
+<PureAside type="note" title="实验室报告">
 
 1978年05月18日  
 A.W.一直对大鼠进行辐射，我们正在等待症状出现。  
 J.E.正在对实验所需的血清进行提纯。  
 我的任务是观察动物症状并记录下它们在实验前的生理数据。
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：恩格尔曼，詹恩(jengelmann@f47.net)  
 至：伍尔夫，安德烈亚斯(awolf@f47.net)，文森特，茱莉亚(jvincent@f47.net)  
@@ -194,9 +194,9 @@ J.E.正在对实验所需的血清进行提纯。
 我有个不情之请，我希望这个冬天你们可以自愿留在研究设施中继续工作。我相信只要我们可以保持现在的劲头，就一定能实现更大的突破。  
 再次感谢，詹恩·恩格尔曼
 
-:::
+</PureAside>
 
-::: info 信件
+<PureAside type="note" title="信件">
 
 FAO组织本杰明·布罗迪  
 47号设施  
@@ -210,9 +210,9 @@ FAO组织本杰明·布罗迪
 真诚的，瑞秋·常  
 阿卡塔斯员工联络员
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：伍尔夫，安德烈亚斯(awolf@f47.net)  
 至：文森特，茱莉娅(jvincent@f47.net)  
@@ -223,9 +223,9 @@ FAO组织本杰明·布罗迪
 我意识到他应该是在梦游，于是将他扶回了床上，他一直都没醒过来。  
 最奇怪的是，他挖的坑非常深。我觉得昨晚绝不是他第一次起床挖洞。我们得留意一下。我觉得他最近精神一定有些濒临崩溃了。
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：伍尔夫，安德烈亚斯(awolf@f47.net)  
 至：罗兹·卡尔文(crhodes@f47.net)  
@@ -235,9 +235,9 @@ FAO组织本杰明·布罗迪
 我相信那里会对你的旅程大有助益。
 ![](image/2号建筑.webp)
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：罗兹·卡尔文(crhodes@f47.net)  
 至：布罗迪·本杰明(bbrody@f47.net)  
@@ -249,9 +249,9 @@ FAO组织本杰明·布罗迪
 ![](image/沉车.webp)
 ![](image/帐篷.webp)
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：罗兹·卡尔文(crhodes@f47.net)  
 至：恩格尔曼，詹恩(jengelmann@f47.net)  
@@ -262,9 +262,9 @@ FAO组织本杰明·布罗迪
 这里的生活实在是太无聊了。要不要周五玩7牌梭哈？
 ![](image/日历六月.webp)
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：恩格尔曼，詹恩(jengelmann@f47.net)  
 至：文森特，茱莉娅(jvincent@f47.net)  
@@ -275,9 +275,9 @@ FAO组织本杰明·布罗迪
 我只需要再对血清做些调整就可以开始试验了。  
 我觉得我今晚一定睡不着了！
 
-:::
+</PureAside>
 
-::: info 实验室报告
+<PureAside type="note" title="实验室报告">
 
 1978年06月29日  
 介绍：研究过上周的实验结果后，我决定冒险在自己身体上实验泰坦细菌。  
@@ -290,9 +290,9 @@ FAO组织本杰明·布罗迪
 J.E.
 ![](image/注射病毒.webp)
 
-:::
+</PureAside>
 
-::: info 茱莉亚的日志
+<PureAside type="note" title="茱莉亚的日志">
 
 1978年06月30日  
 我被这个冬天第一场真正的雪暴惊醒。从势头看，这场雪暴应该会持续几天甚至几周时间。  
@@ -303,9 +303,9 @@ J.E.
 我们不能再浪费实验资源了，所以把这两只大鼠隔离了起来。  
 我得小心不能把詹恩的实验告诉安德烈亚斯，詹恩说让我暂时不要跟别人讲。
 
-:::
+</PureAside>
 
-::: info 医务室报告
+<PureAside type="note" title="医务室报告">
 
 1978年07月02日  
 茱莉娅病了。吃过晚饭后，她突然倒在了地板上，剧烈地抽搐。  
@@ -318,9 +318,9 @@ J.E.
 ![](image/信号塔.webp)
 ![](image/信号塔梯子.webp)
 
-:::
+</PureAside>
 
-::: info 卡尔文的日志
+<PureAside type="note" title="卡尔文的日志">
 
 1978年07月07日  
 哦，英年早逝的茱莉亚...  
@@ -332,9 +332,9 @@ J.E.
 如果有人读到了这张字条，请转告我的妻子和孩子我爱他们。
 ![](image/野外告示牌.webp)
 
-:::
+</PureAside>
 
-::: info 詹恩的日志
+<PureAside type="note" title="詹恩的日志">
 
 1978年07月08日  
 他们都去世了，都是我的错。  
@@ -346,9 +346,9 @@ J.E.
 ![](image/宿舍.webp)
 ![](image/冰牢.webp)
 
-:::
+</PureAside>
 
-::: info 便签
+<PureAside type="note" title="便签">
 
 你好，E博士，我注意到你的黑眼圈了，我们大家都很担心你的身体。  
 别太逞强了，我知道你的感觉，我也知道应该怎么办。  
@@ -358,9 +358,9 @@ J.E.
 多保重，博士  
 本
 
-:::
+</PureAside>
 
-::: info 便签
+<PureAside type="note" title="便签">
 
 布罗迪，  
 我在实验室工作台上放的是腐蚀剂的配方。有了这种腐蚀剂，我就能像用刀切黄油一样将那些破轴搞定了。  
@@ -368,9 +368,9 @@ J.E.
 你要是进了医务室，我和茱莉娅得浪费多少宝贵时间啊！  
 ——伍尔夫
 
-:::
+</PureAside>
 
-::: info 邮件
+<PureAside type="note" title="邮件">
 
 自：密码提示(server@f47.net)  
 至：恩格尔曼，詹恩(jengelmann@f47.net)  
@@ -379,9 +379,9 @@ J.E.
 这是一条系统信息，请勿回复
 ![](image/密码锁.webp)
 
-:::
+</PureAside>
 
-::: tip 系统提示
+<PureAside type="tip" title="系统提示">
 
 选择条目  
 1. MAIL主题：安全  
@@ -412,9 +412,9 @@ LOGIN詹恩·恩格尔曼
 \>提醒将发送至调查室终端  
 \>打开自动邮件以获取密码。
 
-:::
+</PureAside>
 
-::: tip 系统提示
+<PureAside type="tip" title="系统提示">
 
 选择条目  
 1. MAIL主题：圣诞派对想法  
@@ -424,9 +424,9 @@ LOGIN詹恩·恩格尔曼
 5. 操作玩《北极逃生》
 ![](image/井台.webp)
 
-:::
+</PureAside>
 
-::: warning 警告
+<PureAside type="caution" title="警告">
 
 运行温度在-5至-3摄氏度之间  
 设定温度，调整系统，正在等待样本  
@@ -446,9 +446,9 @@ LOGIN詹恩·恩格尔曼
 \>[已激活]
 ![](image/B3.webp)
 
-:::
+</PureAside>
 
-::: danger 广播
+<PureAside type="danger" title="广播">
 
 疾病控制中心今天发布了一项全球紧急声明，中国以及北美地区发现了泰坦病毒。  
 欧洲和非洲的很多地区也已经采取了隔离措施，以防这种致命病原体的扩散。  
@@ -457,7 +457,7 @@ LOGIN詹恩·恩格尔曼
 人类一族危在旦夕，我们需要万众一心，众志成城。人类史上最黑暗的时代已经来临。
 ![](image/收音机.webp)
 
-:::
+</PureAside>
 
 ![](image/雪路.webp)
 

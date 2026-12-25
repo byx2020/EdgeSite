@@ -10,12 +10,12 @@ language: '中文'
 hideOnPageTypes: home
 ---
 
-::: tip 提示
+<PureAside type="tip" title="提示">
 
 最近弄Q群机器人经常用到正则表达式，懒得纯手写正则，但在网上搜到的不是不全就排版乱七八糟，干脆自己弄一份，反正也不麻烦。  
 [正则表达式元字符说明](https://www.runoob.com/regexp/regexp-metachar.html)
 
-:::
+</PureAside>
 
 ## 一、校验数字的表达式
 

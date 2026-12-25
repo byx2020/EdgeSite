@@ -9,19 +9,21 @@ language: '中文'
 hideOnPageTypes: home
 ---
 
-::: details 点击展开
+<PureCollapse title="点击展开">
 
-  <div slot='before' class='mt-2'>你确定要看吗？</div>
-  <div>Lorem ipsum dolor sit amet, vidit suscipit at mei.</div>
+<template #before>
 
-:::
+<div style="margin-top: 0.5rem">你确定要看吗？</div>
 
+</template>
 
-::: details 点击展开
-> **笔记**
->
-> 记录。
->
+Lorem ipsum dolor sit amet, vidit suscipit at mei.
 
+</PureCollapse>
 
-:::
+<details>
+<summary>点击展开</summary>
+
+<PureAside type="note" title="笔记">记录。</PureAside>
+
+</details>

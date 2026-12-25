@@ -9,12 +9,12 @@ heroImage: { src: 'image/txl_450x150.webp', color: '#0376f8ff' }
 language: '中文'
 ---
 
-::: tip 提示
+<PureAside type="tip" title="提示">
 
 本文首发于酷安：[https://www.coolapk.com/feed/62758373](https://www.coolapk.com/feed/62758373?s=MzMwNGEzN2YxNjNjOGZnNjhlOGQ1M2R6a1551)  
 不过本网站的排版更佳，更适合阅读，以下为正文内容
 
-:::
+</PureAside>
 
 不需要使用模块插件，也不会修改QQ本体，  
 所以很安全不用担心被封号或蓝框警告(如下图)，  
