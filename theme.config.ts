@@ -92,6 +92,8 @@ export default defineThemeConfig({
       enable: true,
       server: '/quotes.json',
       fallback: ['唯见月寒日暖，来煎人寿'],
+      // 开启重访刷新：返回/重新进入首页时换一条不同于上次的语录，并在会话内缓存语录列表避免重复请求
+      refresh: true,
     },
     about: {
       title: '关于',
