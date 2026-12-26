@@ -5,7 +5,7 @@ updated: 2026-06-15 19:11:00
 description: 在如今这种“随处可见劝人不要全网同名同头像评论”的潮流之下，依旧坚持全平台昵称头像完全统一的普通人是如何考虑的呢？
 tags:
 - 全网同名
-heroImage: { src: 'image/all-network-same-name_600x200.webp', color: '#6D5AE6' }
+heroImage: { src: 'image/all-network-same-name_600x200.webp', color: '#8e7cc3' }
 language: '中文'
 hideOnPageTypes: home
 ---

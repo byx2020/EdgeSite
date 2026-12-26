@@ -6,7 +6,7 @@ description: 稍微进行了一下汇总和整理
 tags:
 - 小说
 - 起点
-heroImage: { src: 'image/novel-review_600x200.webp', color: '#2E8F8A' }
+heroImage: { src: 'image/novel-review_600x200.webp', color: '#9a8ca8' }
 language: '中文'
 hideOnPageTypes: home
 ---

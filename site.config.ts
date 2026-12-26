@@ -7,7 +7,7 @@ export default defineSiteConfig({
   url: 'https://www.byx2020.com/',
   description: '边缘星2020的个人网站，记录个人文章、作品整理与项目分享等内容',
   seo: {
-    ogImage: '/images/social-card.png',
+    ogImage: '/images/social-card.jpg',
   },
   timezone: 'Asia/Shanghai',
   frontmatter: {

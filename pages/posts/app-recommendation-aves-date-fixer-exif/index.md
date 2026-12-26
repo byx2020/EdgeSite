@@ -5,7 +5,7 @@ description: 通过图片文件Exif信息里面的拍摄时间来恢复修正图
 tags:
 - 图片排序
 - 图片管理
-heroImage: { src: 'image/app-recommendation-aves-date-fixer-exif_600x200.webp', color: '#3478E5' }
+heroImage: { src: 'image/app-recommendation-aves-date-fixer-exif_600x200.webp', color: '#8b8fc4' }
 language: '中文'
 hideOnPageTypes: home
 ---

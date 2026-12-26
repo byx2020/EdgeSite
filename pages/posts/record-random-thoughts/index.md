@@ -7,7 +7,7 @@ tags:
 - 思维记录
 - 胡思乱想
 - 精神内耗
-heroImage: { src: 'image/record-random-thoughts_600x200.webp', color: '#47B5A4' }
+heroImage: { src: 'image/record-random-thoughts_600x200.webp', color: '#8a9bb0' }
 language: '中文'
 ---
 

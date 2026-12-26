@@ -12,7 +12,7 @@ const friends = [
   { name: 'CWorld Site', intro: '求知若愚，虚怀若谷', link: 'https://cworld0.com/', avatar: 'https://gravatar.loli.net/avatar/1ffe42aa45a6b1444a786b1f32dfa8aa?s=200' },
 ]
 const specialLinks = [
-  { name: '虫洞', intro: '随机前往十年之约的成员博客', link: 'https://www.foreverblog.cn/go.html', avatar: '/images/wormhole.png' },
+  { name: '虫洞', intro: '随机前往十年之约的成员博客', link: 'https://www.foreverblog.cn/go.html', avatar: '/images/wormhole.webp' },
   { name: '开往', intro: '随机前往开往的成员博客', link: 'https://www.travellings.cn/go.html', avatar: '/images/travelling.png' },
 ]
 const logbook = [

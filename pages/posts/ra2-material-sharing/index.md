@@ -5,7 +5,7 @@ description: 红色警戒2的建筑shp素材分享，适合用在原版或者尤
 tags:
 - 红警2
 - 地图
-heroImage: { src: 'image/ra2-material-sharing_600x200.webp', color: '#D9483B' }
+heroImage: { src: 'image/ra2-material-sharing_600x200.webp', color: '#b08e7c' }
 language: '中文'
 ---
 
