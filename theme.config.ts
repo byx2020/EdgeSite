@@ -32,7 +32,10 @@ export default defineThemeConfig({
   },
 
   home: {
+    // 静态首帧海报：SSR 首屏立即显示，同时作为 feed 图标与加载失败兜底
     avatar: '/images/avatar.webp',
+    // 动态头像：页面加载完成后的空闲时段低优先级加载，解码完成后淡入循环播放；文件名含内容哈希
+    avatarAnimated: '/images/avatar-anim.ef7dbfdb.webp',
     author: '边缘星2020',
     socials: [
       {

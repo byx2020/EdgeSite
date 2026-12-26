@@ -4,6 +4,11 @@
 /assets/*
   Cache-Control: public, max-age=31556952, immutable
 
+# 首页动态头像同样带内容哈希（avatar-anim.<hash>.webp），可长期强缓存；
+# 静态海报 /images/avatar.webp 会被替换但路径不变，保持默认的 max-age=0、每次校验
+/images/avatar-anim.*.webp
+  Cache-Control: public, max-age=31556952, immutable
+
 # 基础安全响应头（HTML 保持默认的 max-age=0, must-revalidate）
 /*
   X-Content-Type-Options: nosniff
