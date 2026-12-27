@@ -117,7 +117,7 @@ $$
 
 当前使用 KaTeX 作为数学公式插件，支持的语法请参考 [KaTeX Supported Functions](https://katex.org/docs/supported.html)。
 
-#### 图片
+### 图片
 
 ```markdown
 ![CWorld](https://gravatar.loli.net/avatar/1ffe42aa45a6b1444a786b1f32dfa8aa?s=200)
@@ -127,7 +127,7 @@ $$
 
 ![CWorld](https://gravatar.loli.net/avatar/1ffe42aa45a6b1444a786b1f32dfa8aa?s=200)
 
-#### 删除线
+### 删除线
 
 ```markdown
 ~~删除线~~
@@ -219,7 +219,7 @@ markdown 分段落是需要空一行的。
 
 ### 行内 HTML 元素
 
-目前只支持部分段内 HTML 元素效果，包括 `<kdb> <b> <i> <em> <sup> <sub> <br>` ，如
+目前只支持部分段内 HTML 元素效果，包括 `<kbd> <b> <i> <em> <sup> <sub> <br>` ，如
 
 #### 键位显示
 
