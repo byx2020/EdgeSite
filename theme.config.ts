@@ -4,6 +4,10 @@ import { defineThemeConfig } from 'valaxy-theme-pure'
  * Pure 主题配置（集中维护主题专属选项；站点身份与通用设置见 site.config.ts）
  */
 export default defineThemeConfig({
+  // 全站统一字体（可选）：填写字体名、字体名数组或完整 CSS 字体栈（含通用族，如 serif / sans-serif）；
+  // 留空或删除此项时回退内置「系统字体优先」栈，代码块等宽字体不受影响。
+  // font: 'PingFang SC',
+
   colors: {
     primary: '#9200D1',
   },
