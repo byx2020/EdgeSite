@@ -12,6 +12,11 @@ export default defineThemeConfig({
     primary: '#9200D1',
   },
 
+  // 文章正文首行缩进：全站开启；单篇可用 frontmatter.firstLineIndent 关闭
+  post: {
+    firstLineIndent: true,
+  },
+
   nav: [
     { text: '文章', link: '/posts' },
     { text: '友链', link: '/links' },
