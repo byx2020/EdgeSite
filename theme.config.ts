@@ -20,6 +20,11 @@ export default defineThemeConfig({
     firstLineIndent: true,
   },
 
+  // Waline 评论时间格式：'theme' 跟随全站 dateFormat（默认）；也可填 'yyyy/MM/dd' 等格式，false 关闭
+  comments: {
+    walineDateFormat: 'theme',
+  },
+
   nav: [
     { text: '文章', link: '/posts' },
     { text: '友链', link: '/links' },
