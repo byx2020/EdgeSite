@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.6 14.6 226.8 226.8" role="img" aria-labelledby="title desc">
   <title id="title">Edgechat default logo</title>
   <desc id="desc">A rounded blue chat badge with layered speech bubbles.</desc>
   <defs>
     <linearGradient id="bg" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#dceced" />
-      <stop offset="0.52" stop-color="#c6d8e6" />
-      <stop offset="1" stop-color="#abbbd1" />
+      <stop offset="0" stop-color="#86c3ea" />
+      <stop offset="0.52" stop-color="#5698d6" />
+      <stop offset="1" stop-color="#3574b8" />
     </linearGradient>
     <linearGradient id="bubble" x1="68" y1="64" x2="186" y2="170" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" />

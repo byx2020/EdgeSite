@@ -360,7 +360,7 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
   width: 2.5rem;
   height: 2.5rem;
   margin: 0;
-  padding: 0.5rem;
+  padding: 0.375rem;
   border-radius: 0.5rem;
   background-color: hsl(var(--pure-card));
   box-shadow: none;
