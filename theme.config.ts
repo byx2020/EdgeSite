@@ -11,9 +11,9 @@ export default defineThemeConfig({
   // 全站日期格式（默认 yyyy年MM月dd日；可改为 yyyy/MM/dd、yyyy-MM-dd 等）
   // dateFormat: 'yyyy/MM/dd',
 
-  // 顶栏吸顶背景与移动端展开菜单的半透明背景不透明度（0–1，默认 0.6）
+  // 顶栏吸顶背景与移动端展开菜单的半透明背景不透明度（0–1，默认 0.5）
   header: {
-    backgroundOpacity: 0.6,
+    backgroundOpacity: 0.5,
   },
 
   colors: {
@@ -132,7 +132,7 @@ export default defineThemeConfig({
         {
           title: 'EdgeCloud文档',
           description: '自行搭建维护了六年的Q群工具型机器人，目前主要服务于起点书友群',
-          link: 'https://docs.byx2020.com/',
+          link: 'https://docs.byx2020.com/ec/',
           image: '/images/projects/wallhaven-gj7jee2_cr520x200.webp',
         },
         {
@@ -148,10 +148,10 @@ export default defineThemeConfig({
           image: '/images/projects/RA2map2_cr520x200.webp',
         },
         {
-          title: '边缘短网址转换',
-          description: '基于开源项目Sink部署，主要为机器人EdgeCloud提供长链接缩短服务',
-          link: 'https://link.byx2020.com/_docs/scalar',
-          image: '/images/projects/sink_520x200.webp',
+          title: 'Valaxy-Theme-Pure',
+          description: '复刻自 astro-theme-pure 的 Valaxy 博客主题，配置优先、SSG 就绪',
+          link: 'https://docs.byx2020.com/pure/',
+          image: '/images/projects/valaxy-pure_520x200.webp',
         },
       ],
     },
