@@ -11,9 +11,10 @@ export default defineThemeConfig({
   // 全站日期格式（默认 yyyy年MM月dd日；可改为 yyyy/MM/dd、yyyy-MM-dd 等）
   // dateFormat: 'yyyy/MM/dd',
 
-  // 顶栏吸顶背景与移动端展开菜单的半透明背景不透明度（0–1，默认 0.5）
+  // 吸顶导航栏与移动端展开菜单：不透明度（0–1，默认 0.5）、模糊半径（0–20px，默认 6，0 关闭模糊）
   header: {
     backgroundOpacity: 0.5,
+    backgroundBlur: 6,
   },
 
   colors: {
