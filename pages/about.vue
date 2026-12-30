@@ -50,14 +50,6 @@ const platformGroups = [
   },
 ]
 
-const subSites = [
-  { name: '文档站', domain: 'docs.byx2020.com', description: '收录 EdgeCloud、Pure 主题、自修室与 QQ 相关的文档', href: 'https://docs.byx2020.com/', icon: '/icons/sites/docs.svg' },
-  { name: '短链接', domain: 'link.byx2020.com', description: '基于 Sink 自建的短链接与访问统计服务', href: 'https://link.byx2020.com/', icon: '/icons/sites/link.svg' },
-  { name: '云待办', domain: 'todo.byx2020.com', description: '离线优先、跨端的轻量待办工作台', href: 'https://todo.byx2020.com/', icon: '/icons/sites/todo.svg' },
-  { name: 'EdgeEver', domain: 'note.byx2020.com', description: '自托管的笔记与 AI 个人知识库', href: 'https://note.byx2020.com/', icon: '/icons/sites/note.svg' },
-  { name: 'EdgeChat', domain: 'chat.byx2020.com', description: '支持实时消息、文件加密与 Telegram 桥接的自托管聊天空间', href: 'https://chat.byx2020.com/', icon: '/icons/sites/chat.svg' },
-]
-
 const timeline = [
   { date: '2020-05-02', content: '网站诞生，基于 <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> 框架的 <a href="https://github.com/YunYouJun/hexo-theme-yun" target="_blank" rel="noopener">Yun</a> 主题构建' },
   { date: '2020-11-12', content: '更换网站域名为 <a href="https://www.byx2020.com" target="_blank" rel="noopener">byx2020.com</a>' },
@@ -68,7 +60,6 @@ const timeline = [
 const headings = [
   { id: 'hobbies', text: '兴趣爱好' },
   { id: 'gossips', text: '碎片信息' },
-  { id: 'sub-sites', text: '子站列表' },
   { id: 'social-networks', text: '其他平台' },
   { id: 'about-blog', text: '关于本站' },
 ]
@@ -137,28 +128,6 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
             <summary>{{ item.title }}</summary>
             <p v-html="item.content" />
           </details>
-
-          <h2 id="sub-sites">
-            子站列表
-          </h2>
-          <section class="platform-group" aria-label="子站列表">
-            <div class="platform-grid">
-              <a
-                v-for="site in subSites"
-                :key="site.domain"
-                class="platform-card"
-                :href="site.href"
-                target="_blank"
-                rel="noopener"
-              >
-                <img class="platform-icon site-icon" :src="site.icon" :alt="`${site.name} 图标`" width="40" height="40" loading="lazy">
-                <span class="platform-info">
-                  <span class="platform-name">{{ site.name }}：{{ site.domain }}</span>
-                  <span class="platform-desc">{{ site.description }}</span>
-                </span>
-              </a>
-            </div>
-          </section>
 
           <h2 id="social-networks">
             其他平台
@@ -365,11 +334,6 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
   background-color: hsl(var(--pure-card));
   box-shadow: none;
   object-fit: contain;
-}
-
-.site-icon {
-  flex: none;
-  background-color: #fff;
 }
 
 .platform-info {

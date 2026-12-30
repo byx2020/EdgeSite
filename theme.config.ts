@@ -162,5 +162,63 @@ export default defineThemeConfig({
       moreText: '更多我的文章',
       moreLink: '/posts',
     },
+    // 首页「子站」区块（位于文章列表之后）：标题为域名，简介以「站点名：」开头；
+    // 底部圆形按钮类型支持 github / site / doc / release，背景图位于 public/images/sites/
+    sites: {
+      title: '子站',
+      items: [
+        {
+          title: 'docs.byx2020.com',
+          description: '文档站：汇总收录一些QQ机器人、网站主题相关的文档',
+          link: 'https://docs.byx2020.com/',
+          background: '/images/sites/docs.svg',
+          links: [
+            { type: 'github', href: 'https://github.com/byx2020/EdgeDocs' },
+            { type: 'site', href: 'https://docs.byx2020.com/' },
+            { type: 'doc', href: 'https://docs.byx2020.com/ec/' },
+          ],
+        },
+        {
+          title: 'link.byx2020.com',
+          description: '链接站：基于Sink构建的短链接与访问统计服务',
+          link: 'https://link.byx2020.com/',
+          background: '/images/sites/link.svg',
+          links: [
+            { type: 'github', href: 'https://github.com/miantiao-me/Sink' },
+            { type: 'site', href: 'https://link.byx2020.com/' },
+          ],
+        },
+        {
+          title: 'note.byx2020.com',
+          description: '笔记站：基于EdgeEver构建的现代化开源笔记和AI原生知识库',
+          link: 'https://note.byx2020.com/',
+          background: '/images/sites/note.svg',
+          links: [
+            { type: 'github', href: 'https://github.com/tianma-if/edgeever' },
+            { type: 'site', href: 'https://note.byx2020.com/' },
+          ],
+        },
+        {
+          title: 'todo.byx2020.com',
+          description: '待办站：基于YunToDo构建的轻量跨端待办工作台',
+          link: 'https://todo.byx2020.com/',
+          background: '/images/sites/todo.svg',
+          links: [
+            { type: 'github', href: 'https://github.com/YunLeFun/todo' },
+            { type: 'site', href: 'https://todo.byx2020.com/' },
+          ],
+        },
+        {
+          title: 'chat.byx2020.com',
+          description: '聊天站：基于EdgeChat构建、可与TG双向桥接的加密即时聊天系统',
+          link: 'https://chat.byx2020.com/',
+          background: '/images/sites/chat.svg',
+          links: [
+            { type: 'github', href: 'https://github.com/aozorae/Edgechat' },
+            { type: 'site', href: 'https://chat.byx2020.com/' },
+          ],
+        },
+      ],
+    },
   },
 })
