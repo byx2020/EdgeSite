@@ -131,7 +131,7 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
           <ul>
             <li>在你的网站上推荐了本站链接</li>
             <li>站点可访问且拥有正式域名</li>
-            <li>至少五篇原创文章且最近一年更新过</li>
+            <li>至少三篇原创文章且最近两年更新过</li>
             <li>内容不违反国家法律</li>
           </ul>
         </article>
