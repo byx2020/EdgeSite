@@ -13,7 +13,7 @@ const friends = [
 ]
 const specialLinks = [
   { name: '虫洞', intro: '随机前往十年之约的成员博客', link: 'https://www.foreverblog.cn/go.html', avatar: '/images/wormhole.webp' },
-  { name: '开往', intro: '随机前往开往的成员博客', link: 'https://www.travellings.cn/go.html', avatar: '/images/travelling.png' },
+  { name: '开往', intro: '随机前往开往的成员博客', link: 'https://www.travellings.cn/go.html', avatar: '/images/travelling.webp' },
 ]
 const logbook = [
   { date: '2025-03-16', content: '有漏水吗？' },
@@ -79,20 +79,14 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
             友情链接
           </h2>
           <div class="friend-grid">
-            <a
+            <PureLinkCard
               v-for="friend in friends"
               :key="friend.link"
-              class="friend-card"
-              :href="friend.link"
-              target="_blank"
-              rel="noopener"
-            >
-              <img class="friend-avatar" :src="friend.avatar" :alt="friend.name" width="56" height="56" loading="lazy">
-              <span class="friend-info">
-                <span class="friend-name">{{ friend.name }}</span>
-                <span class="friend-intro">{{ friend.intro }}</span>
-              </span>
-            </a>
+              :name="friend.name"
+              :intro="friend.intro"
+              :link="friend.link"
+              :avatar="friend.avatar"
+            />
           </div>
 
           <details class="doc-details">
@@ -111,20 +105,14 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
             特殊链接
           </h2>
           <div class="friend-grid">
-            <a
+            <PureLinkCard
               v-for="link in specialLinks"
               :key="link.link"
-              class="friend-card"
-              :href="link.link"
-              target="_blank"
-              rel="noopener"
-            >
-              <img class="friend-avatar" :src="link.avatar" :alt="link.name" width="56" height="56" loading="lazy">
-              <span class="friend-info">
-                <span class="friend-name">{{ link.name }}</span>
-                <span class="friend-intro">{{ link.intro }}</span>
-              </span>
-            </a>
+              :name="link.name"
+              :intro="link.intro"
+              :link="link.link"
+              :avatar="link.avatar"
+            />
           </div>
 
           <h2 id="apply-links">
@@ -217,63 +205,6 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
   grid-template-columns: 1fr;
   gap: 0.875rem;
   margin: 1rem 0;
-}
-
-.friend-card {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0.75rem;
-  height: 100%;
-  padding: 0.625rem 1rem;
-  overflow: hidden;
-  border: 1px solid hsl(var(--pure-border));
-  border-radius: 1rem;
-  background-color: hsl(var(--pure-background));
-  color: hsl(var(--pure-foreground));
-  text-align: start;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
-}
-
-.friend-card:hover {
-  background-color: hsl(var(--pure-muted));
-}
-
-.friend-avatar {
-  flex: none;
-  width: 3.5rem;
-  height: 3.5rem;
-  min-width: 3.5rem;
-  margin: 0;
-  border-radius: 9999px;
-  box-shadow: none;
-  object-fit: cover;
-  background-color: hsl(var(--pure-card));
-}
-
-.friend-info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  min-width: 0;
-  text-align: start;
-}
-
-.friend-name {
-  overflow: hidden;
-  color: hsl(var(--pure-foreground));
-  font-size: 0.875rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.friend-intro {
-  overflow: hidden;
-  color: hsl(var(--pure-muted-foreground));
-  font-size: 0.75rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .doc-details {
@@ -383,6 +314,12 @@ const tocHeaders = headings.map(item => ({ title: item.text, link: `#${item.id}`
 
   .doc-aside {
     display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .friend-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 </style>
