@@ -67,6 +67,8 @@ export default defineThemeConfig({
     avatar: '/images/avatar.webp',
     // 动态头像：页面加载完成后的空闲时段低优先级加载，解码完成后淡入循环播放；文件名含内容哈希
     avatarAnimated: '/images/avatar-anim.c19dc5bd.webp',
+    // 低像素密度屏幕（devicePixelRatio ≤ 1.5）使用 180×180 小图减少流量；高像素密度屏幕仍用上方 360×360 原图
+    avatarAnimatedSmall: '/images/avatar-anim-180.7986b79a.webp',
     author: '边缘星2020',
     socials: [
       {

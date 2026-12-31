@@ -34,7 +34,7 @@ const platformGroups = [
       { name: 'NGA(漩涡书院)', description: '帖子数：33', href: 'https://bbs.nga.cn/read.php?tid=38216124', icon: '/icons/platform/nga.svg' },
       { name: '酷安', description: '动态数：12', href: 'https://www.coolapk.com/feed/62758373', icon: '/icons/platform/酷安.svg' },
       { name: 'Lofter(乐乎)', description: '文章数：3', href: 'https://byx2020.lofter.com/', icon: '/icons/platform/lofter.svg' },
-      { name: '红警DIY论坛', description: '主题数：3', href: 'https://bbs.ra2diy.com/forum.php?mod=viewthread&tid=21688', icon: '/icons/platform/ra2diy.svg' },
+      { name: '红警DIY论坛', description: '主题数：3', href: 'https://bbs.ra2diy.com/forum.php?mod=viewthread&tid=21688', icon: '/icons/platform/ra2diy.webp' },
     ],
   },
   {
@@ -44,7 +44,7 @@ const platformGroups = [
       { name: '网易云音乐', description: '歌单数：11', href: 'https://music.163.com/#/playlist?id=619361927', icon: '/icons/platform/网易云音乐.svg' },
       { name: '哔哩哔哩', description: '视频数：3', href: 'https://space.bilibili.com/143571804', icon: '/icons/platform/哔哩哔哩.svg' },
       { name: 'Steam', description: '游戏数：47', href: 'https://steamcommunity.com/id/byx2020/', icon: '/icons/platform/steam.svg' },
-      { name: '红警战网(地图作者)', description: '地图数：23', href: 'https://bbs.ra2ol.com/mapcenter/author.php?aid=68', icon: '/icons/platform/ra2.svg' },
+      { name: '红警战网(地图作者)', description: '地图数：23', href: 'https://bbs.ra2ol.com/mapcenter/author.php?aid=68', icon: '/icons/platform/ra2.webp' },
       { name: 'QQ机器人(EdgeCloud)', description: '功能数：69', href: 'https://docs.byx2020.com/', icon: '/icons/platform/机器人.svg' },
     ],
   },

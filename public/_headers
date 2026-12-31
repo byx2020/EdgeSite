@@ -13,6 +13,11 @@
 /images/projects/*
   Cache-Control: public, max-age=31556952, immutable
 
+# 文章封面图（单张约 10KB、路径固定且暂未带内容哈希）：30 天缓存减少重复校验；
+# 若替换同名封面文件，访问端最多可能看到旧图 30 天，必要时请改名后引用
+/images/covers/*
+  Cache-Control: public, max-age=2592000
+
 # 基础安全响应头（HTML 保持默认的 max-age=0, must-revalidate）
 /*
   X-Content-Type-Options: nosniff
