@@ -9,6 +9,10 @@
 /images/avatar-anim.*.webp
   Cache-Control: public, max-age=31556952, immutable
 
+# 低像素密度动态头像小图（avatar-anim-<width>.<hash>.webp）同样带内容哈希，可长期强缓存
+/images/avatar-anim-*.webp
+  Cache-Control: public, max-age=31556952, immutable
+
 # 项目卡片背景图文件名带内容哈希（<name>-<width>-<hash>.webp），内容变更即换名，可长期强缓存
 /images/projects/*
   Cache-Control: public, max-age=31556952, immutable
