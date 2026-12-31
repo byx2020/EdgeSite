@@ -45,6 +45,7 @@ export default defineThemeConfig({
         name: '边缘星云(Q群)',
         link: 'https://jq.qq.com/?_wv=1027&k=ZVt5LPDq',
         icon: 'custom:qq-group',
+        scale: 1.2,
       },
       {
         name: 'GitHub',
