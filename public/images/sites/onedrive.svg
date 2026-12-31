@@ -25,8 +25,33 @@
   <rect x="300" y="0" width="500" height="360" fill="url(#c-dots)"/>
   <text x="326" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">ONEDRIVE</text>
 
-  <g filter="url(#c-shadow)"><rect x="500" y="60" width="240" height="240" rx="56" fill="#ffffff" stroke="#d7e4f5" stroke-width="1.4"/></g>
-  <svg x="552" y="110" width="136" height="136" viewBox="0 0 24 24"><path fill="#0a66c2" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.99 5.99 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+  <g filter="url(#c-shadow)"><svg x="506" y="66" width="228" height="228" viewBox="0 0 120 120"><defs>
+    <linearGradient id="od-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfbfb"/>
+      <stop offset="1" stop-color="#e4e9ee"/>
+    </linearGradient>
+    <linearGradient id="od-blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4e90ef"/>
+      <stop offset="0.55" stop-color="#5aa5f4"/>
+      <stop offset="1" stop-color="#a7d4ff"/>
+    </linearGradient>
+    <linearGradient id="od-red" x1="0" y1="1" x2="0.8" y2="0">
+      <stop offset="0" stop-color="#c82b60"/>
+      <stop offset="0.6" stop-color="#df3a7e"/>
+      <stop offset="1" stop-color="#f2a4c1"/>
+    </linearGradient>
+    <clipPath id="od-tri">
+      <path d="M60 25 99 86H21z"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="25" fill="url(#od-bg)" stroke="#d7dce1" stroke-width="2.4"/>
+  <g clip-path="url(#od-tri)">
+    <rect x="18" y="22" width="84" height="68" fill="#f8fafc"/>
+    <path d="M20 86c15-13 28-17 41-20 14-3 26-2 39 20z" fill="url(#od-blue)"/>
+    <path d="M44 52c6-5 13-7 20-6l0 18c-11 0-20 4-30 14z" fill="url(#od-red)" opacity="0.95"/>
+    <path d="M64 64c9-10 18-13 27-4l9 26H64z" fill="url(#od-blue)" opacity="0.88"/>
+  </g>
+  <path d="M60 25 99 86H21z" fill="none" stroke="#c5cbd2" stroke-width="3" stroke-linejoin="round"/></svg></g>
   <path d="M520 344c8-22 34-32 56-22 12-18 38-24 58-12 17 2 30 13 36 28v8H520z" fill="#0a66c2" opacity="0.15"/>
   <path d="M532 324c10-14 30-18 44-10 8-12 26-15 38-7 11 2 19 9 24 19" fill="none" stroke="#0a66c2" stroke-opacity="0.30" stroke-width="3.5" stroke-linecap="round"/>
   <circle cx="716" cy="300" r="5" fill="#0a66c2" opacity="0.35"/>
