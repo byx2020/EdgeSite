@@ -42,6 +42,11 @@ export default defineThemeConfig({
     powered: true,
     social: [
       {
+        name: '边缘星云(Q群)',
+        link: 'https://jq.qq.com/?_wv=1027&k=ZVt5LPDq',
+        icon: 'custom:qq-group',
+      },
+      {
         name: 'GitHub',
         link: 'https://github.com/byx2020',
         icon: 'i-ri-github-line',
@@ -107,10 +112,11 @@ export default defineThemeConfig({
         scale: 0.9529,
       },
       {
-        name: '边缘星墟',
-        link: 'https://jq.qq.com/?_wv=1027&k=9StgNYMV',
+        name: '边缘星云(Q群)',
+        link: 'https://jq.qq.com/?_wv=1027&k=ZVt5LPDq',
         icon: 'custom:qq-group',
         color: '#12B7F5',
+        flip: true,
       },
     ],
     quote: {
