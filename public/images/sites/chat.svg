@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
   <defs>
     <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
@@ -12,20 +12,20 @@
     <pattern id="c-dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.7" fill="#3d7fc4" opacity="0.12"/>
     </pattern>
-    <filter id="c-shadow" filterUnits="userSpaceOnUse" x="360" y="40" width="440" height="440">
-      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#2a1747" flood-opacity="0.18"/>
+    <filter id="c-shadow" filterUnits="userSpaceOnUse" x="340" y="0" width="460" height="360">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2a1747" flood-opacity="0.18"/>
     </filter>
   </defs>
-  <rect width="800" height="520" fill="url(#c-bg)"/>
-  <circle cx="612" cy="258" r="290" fill="url(#c-glow)"/>
+  <rect width="800" height="360" fill="url(#c-bg)"/>
+  <circle cx="612" cy="180" r="230" fill="url(#c-glow)"/>
   <g fill="none" stroke="#3d7fc4" stroke-opacity="0.12">
-    <circle cx="612" cy="268" r="246" stroke-width="1.8"/>
-    <circle cx="612" cy="268" r="196" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <circle cx="612" cy="188" r="176" stroke-width="1.8"/>
+    <circle cx="612" cy="188" r="138" stroke-width="1.5" stroke-dasharray="3 10"/>
   </g>
-  <rect x="300" y="0" width="500" height="520" fill="url(#c-dots)"/>
-  <text x="388" y="128" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">CHAT</text>
+  <rect x="300" y="0" width="500" height="360" fill="url(#c-dots)"/>
+  <text x="360" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">CHAT</text>
 
-  <g filter="url(#c-shadow)"><svg x="506" y="154" width="228" height="228" viewBox="14.6 14.6 226.8 226.8"><title id="title">Edgechat default logo</title>
+  <g filter="url(#c-shadow)"><svg x="506" y="66" width="228" height="228" viewBox="14.6 14.6 226.8 226.8"><title id="title">Edgechat default logo</title>
   <desc id="desc">A rounded blue chat badge with layered speech bubbles.</desc>
   <defs>
     <linearGradient id="bg" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
@@ -57,13 +57,13 @@
   <circle cx="132" cy="124.5" r="6.5" fill="#dceced" />
   <circle cx="149" cy="124.5" r="6.5" fill="#dceced" />
   <circle cx="166" cy="124.5" r="6.5" fill="#dceced" /></svg></g>
-  <path d="M548 450l-5 19 20-19z" fill="#3d7fc4" opacity="0.17"/>
-  <rect x="516" y="404" width="148" height="50" rx="25" fill="#3d7fc4" opacity="0.17"/>
+  <path d="M548 344l-5 15 20-15z" fill="#3d7fc4" opacity="0.17"/>
+  <rect x="520" y="306" width="142" height="36" rx="18" fill="#3d7fc4" opacity="0.17"/>
   <g fill="#3d7fc4" opacity="0.42">
-    <circle cx="562" cy="429" r="5"/><circle cx="590" cy="429" r="5"/><circle cx="618" cy="429" r="5"/>
+    <circle cx="560" cy="324" r="4.5"/><circle cx="586" cy="324" r="4.5"/><circle cx="612" cy="324" r="4.5"/>
   </g>
-  <rect x="640" y="444" width="96" height="38" rx="19" fill="none" stroke="#3d7fc4" stroke-opacity="0.34" stroke-width="4"/>
+  <rect x="644" y="322" width="86" height="26" rx="13" fill="none" stroke="#3d7fc4" stroke-opacity="0.34" stroke-width="3.5"/>
   <g fill="#3d7fc4" opacity="0.38">
-    <circle cx="664" cy="463" r="4"/><circle cx="688" cy="463" r="4"/><circle cx="712" cy="463" r="4"/>
+    <circle cx="666" cy="335" r="3.5"/><circle cx="688" cy="335" r="3.5"/><circle cx="710" cy="335" r="3.5"/>
   </g>
 </svg>

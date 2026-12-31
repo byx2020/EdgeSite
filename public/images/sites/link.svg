@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
   <defs>
     <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
@@ -12,21 +12,21 @@
     <pattern id="c-dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.7" fill="#56507a" opacity="0.12"/>
     </pattern>
-    <filter id="c-shadow" filterUnits="userSpaceOnUse" x="360" y="40" width="440" height="440">
-      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#2a1747" flood-opacity="0.18"/>
+    <filter id="c-shadow" filterUnits="userSpaceOnUse" x="340" y="0" width="460" height="360">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2a1747" flood-opacity="0.18"/>
     </filter>
   </defs>
-  <rect width="800" height="520" fill="url(#c-bg)"/>
-  <circle cx="612" cy="258" r="290" fill="url(#c-glow)"/>
+  <rect width="800" height="360" fill="url(#c-bg)"/>
+  <circle cx="612" cy="180" r="230" fill="url(#c-glow)"/>
   <g fill="none" stroke="#56507a" stroke-opacity="0.12">
-    <circle cx="612" cy="268" r="246" stroke-width="1.8"/>
-    <circle cx="612" cy="268" r="196" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <circle cx="612" cy="188" r="176" stroke-width="1.8"/>
+    <circle cx="612" cy="188" r="138" stroke-width="1.5" stroke-dasharray="3 10"/>
   </g>
-  <rect x="300" y="0" width="500" height="520" fill="url(#c-dots)"/>
-  <text x="388" y="128" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">LINK</text>
+  <rect x="300" y="0" width="500" height="360" fill="url(#c-dots)"/>
+  <text x="360" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">LINK</text>
 
-  <g filter="url(#c-shadow)"><rect x="500" y="148" width="240" height="240" rx="56" fill="#ffffff" stroke="#e9ddf7" stroke-width="1.4"/></g>
-  <svg x="566" y="188" width="108" height="160" viewBox="288 180 448 664"><defs>
+  <g filter="url(#c-shadow)"><rect x="500" y="60" width="240" height="240" rx="56" fill="#ffffff" stroke="#e9ddf7" stroke-width="1.4"/></g>
+  <svg x="566" y="100" width="108" height="160" viewBox="288 180 448 664"><defs>
     <clipPath id="bolt"><path d="M 563 203 Q 577 186 574 209 L 528 484 L 705 484 Q 728 484 714 502 L 461 821 Q 447 838 450 815 L 496 540 L 319 540 Q 296 540 310 522 Z"/></clipPath>
     <linearGradient id="upper" x1="340" y1="210" x2="560" y2="555" gradientUnits="userSpaceOnUse">
       <stop stop-color="#18181b"/>
@@ -45,10 +45,10 @@
     <path d="M 304 540 L 528 484 L 720 484 L 496 540 Z" fill="#18181b" fill-opacity=".92"/>
   </g></svg>
   <g fill="#56507a" opacity="0.20">
-    <rect x="520" y="448" width="24" height="38" rx="6"/>
-    <rect x="558" y="430" width="24" height="56" rx="6"/>
-    <rect x="596" y="406" width="24" height="80" rx="6"/>
+    <rect x="536" y="324" width="22" height="24" rx="5"/>
+    <rect x="576" y="314" width="22" height="34" rx="5"/>
+    <rect x="616" y="304" width="22" height="44" rx="5"/>
   </g>
-  <path d="M538 438l36-18 40 10 72-32" fill="none" stroke="#56507a" stroke-opacity="0.34" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="686" cy="398" r="6.5" fill="#56507a" opacity="0.40"/>
+  <path d="M540 318l42-8 36 6 68-18" fill="none" stroke="#56507a" stroke-opacity="0.34" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="690" cy="298" r="6.5" fill="#56507a" opacity="0.40"/>
 </svg>

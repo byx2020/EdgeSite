@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.52" stop-color="#fbf8ff"/>
+      <stop offset="1" stop-color="#eee4fa"/>
+    </linearGradient>
+    <radialGradient id="c-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0a66c2" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#0a66c2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="c-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.7" fill="#0a66c2" opacity="0.12"/>
+    </pattern>
+    <filter id="c-shadow" filterUnits="userSpaceOnUse" x="340" y="0" width="460" height="360">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2a1747" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="360" fill="url(#c-bg)"/>
+  <circle cx="612" cy="180" r="230" fill="url(#c-glow)"/>
+  <g fill="none" stroke="#0a66c2" stroke-opacity="0.12">
+    <circle cx="612" cy="188" r="176" stroke-width="1.8"/>
+    <circle cx="612" cy="188" r="138" stroke-width="1.5" stroke-dasharray="3 10"/>
+  </g>
+  <rect x="300" y="0" width="500" height="360" fill="url(#c-dots)"/>
+  <text x="326" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="4" fill="#231a36" opacity="0.11">ONEDRIVE</text>
+
+  <g filter="url(#c-shadow)"><rect x="500" y="60" width="240" height="240" rx="56" fill="#ffffff" stroke="#d7e4f5" stroke-width="1.4"/></g>
+  <svg x="552" y="110" width="136" height="136" viewBox="0 0 24 24"><path fill="#0a66c2" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.99 5.99 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+  <path d="M520 344c8-22 34-32 56-22 12-18 38-24 58-12 17 2 30 13 36 28v8H520z" fill="#0a66c2" opacity="0.15"/>
+  <path d="M532 324c10-14 30-18 44-10 8-12 26-15 38-7 11 2 19 9 24 19" fill="none" stroke="#0a66c2" stroke-opacity="0.30" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="716" cy="300" r="5" fill="#0a66c2" opacity="0.35"/>
+</svg>
